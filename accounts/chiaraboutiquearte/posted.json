@@ -1,5 +1,5 @@
 {
-  "counter": 22,
+  "counter": 23,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -229,6 +229,17 @@
       "product": null,
       "community": null,
       "thread_id": "2126768457555268012",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-28T22:01:37+00:00",
+      "text": "IX · The Hermit\n\nThe Hermit reminds you that reflection is allowed.\n\nHold onto this energy today.\n\n💜",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_hermit",
+      "product": null,
+      "community": null,
+      "thread_id": "2126798694649397710",
       "reply_id": null
     }
   ],
