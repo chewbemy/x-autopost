@@ -1,5 +1,5 @@
 {
-  "counter": 23,
+  "counter": 24,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -230,6 +230,16 @@
       "community": null,
       "thread_id": "2126775886565478474",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-28T22:30:58+00:00",
+      "text": "Not this: \"What's for dinner? You never plan anything.\"\n\nSay this instead: \"Can we decide this week's meals together? I'll pick the groceries, you pick two dinners you're craving.\"\n\nThe first starts a trial. The second starts a plan. 🌿🧡",
+      "pillar": "food",
+      "format": "script",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "2126806079778509156",
+      "reply_id": "2126806081250734310"
     }
   ],
   "started": "2026-11-24"
