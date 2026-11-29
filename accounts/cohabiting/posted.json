@@ -1,5 +1,5 @@
 {
-  "counter": 25,
+  "counter": 26,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -249,6 +249,16 @@
       "product": null,
       "community": null,
       "thread_id": "2127010098702659880",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T17:01:47+00:00",
+      "text": "Common mistake: quietly redoing the job your partner just did. The towel refolded, the dishwasher reloaded.\n\nThe fix: agree on two or three things that truly matter, and let the rest be done their way. Done differently is still done. 🏡🌿",
+      "pillar": "chores",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "2127085628139729049",
       "reply_id": null
     }
   ],
