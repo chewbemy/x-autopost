@@ -235,7 +235,11 @@ def call_claude(system, user):
     if resp.status_code != 200:
         raise RuntimeError(f"Claude API error {resp.status_code}: {resp.text[:500]}")
     data = resp.json()
-    return "".join(b.get("text", "") for b in data["content"] if b.get("type") == "text")
+    text = "".join(b.get("text", "") for b in data["content"] if b.get("type") == "text")
+    if not text.strip():
+        kinds = ",".join(b.get("type", "?") for b in data.get("content", [])) or "none"
+        log(f"empty answer from the model (stop_reason={data.get('stop_reason')}, blocks={kinds})")
+    return text
 
 
 def parse_json(raw):
