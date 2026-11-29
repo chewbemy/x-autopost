@@ -1,5 +1,5 @@
 {
-  "counter": 29,
+  "counter": 30,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -289,6 +289,16 @@
       "product": null,
       "community": null,
       "thread_id": "2127153402081874259",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T23:01:06+00:00",
+      "text": "Some couples split rent 50/50. Some split by income. Some pool everything. Each can work, as long as both of you chose it on purpose.\n\nThe quiet risk is a split nobody ever discussed. What would make your money setup feel fair to both of you? 🔑🧡",
+      "pillar": "money",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "2127176049595171100",
       "reply_id": null
     }
   ],
