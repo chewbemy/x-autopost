@@ -1,5 +1,5 @@
 {
-  "counter": 24,
+  "counter": 25,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -240,6 +240,16 @@
       "community": null,
       "thread_id": "2126806079778509156",
       "reply_id": "2126806081250734310"
+    },
+    {
+      "date": "2026-11-29T12:01:40+00:00",
+      "text": "Myth: couple rituals have to be big and planned, like a weekly date night.\n\nTruth: the ones that last are tiny and nearly free. Pick one thing you do anyway, like making tea or turning off the lights, and do it together on purpose. 🔑🧡",
+      "pillar": "rituals",
+      "format": "myth",
+      "product": null,
+      "community": null,
+      "thread_id": "2127010098702659880",
+      "reply_id": null
     }
   ],
   "started": "2026-11-24"

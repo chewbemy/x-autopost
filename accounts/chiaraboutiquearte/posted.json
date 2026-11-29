@@ -1,5 +1,5 @@
 {
-  "counter": 23,
+  "counter": 24,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -240,6 +240,17 @@
       "product": null,
       "community": null,
       "thread_id": "2126798694649397710",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T12:01:37+00:00",
+      "text": "XX · Judgement\n\nJudgement reminds you that calling is allowed.\n\nRead it, then close your eyes for three breaths. 💜 🔮",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:judgement",
+      "product": null,
+      "community": null,
+      "thread_id": "2127010088237863372",
       "reply_id": null
     }
   ],
