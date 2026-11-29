@@ -1,5 +1,5 @@
 {
-  "counter": 25,
+  "counter": 26,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -262,6 +262,17 @@
       "product": null,
       "community": null,
       "thread_id": "2127040248358089066",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T16:01:29+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\n💜 If you are a Virgo, this one is yours. Save it for your season.\n\nLet this one stay with you tonight. 🌟",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": null,
+      "thread_id": "2127070451071328683",
       "reply_id": null
     }
   ],
