@@ -1,5 +1,5 @@
 {
-  "counter": 24,
+  "counter": 25,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -251,6 +251,17 @@
       "product": null,
       "community": null,
       "thread_id": "2127010088237863372",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T14:01:28+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\nAquarius in three words: original, independent, visionary.\n\n🌟⭐",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": null,
+      "thread_id": "2127040248358089066",
       "reply_id": null
     }
   ],
