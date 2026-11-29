@@ -1,5 +1,5 @@
 {
-  "counter": 28,
+  "counter": 29,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -295,6 +295,17 @@
       "product": null,
       "community": null,
       "thread_id": "2127130855361421391",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T22:01:27+00:00",
+      "text": "Jupiter\n\nJournal prompt: where is Jupiter asking for your growth?\n\nSave this for the day you need it. 🔮 ✨ 🌟",
+      "pillar": "visual:planet",
+      "format": "video",
+      "subject": "planet:jupiter",
+      "product": null,
+      "community": null,
+      "thread_id": "2127161040291201031",
       "reply_id": null
     }
   ],
