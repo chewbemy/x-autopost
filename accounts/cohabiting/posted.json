@@ -1,5 +1,5 @@
 {
-  "counter": 28,
+  "counter": 29,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -279,6 +279,16 @@
       "product": null,
       "community": null,
       "thread_id": "2127130926798745704",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T21:31:06+00:00",
+      "text": "Thursday night. One of you has an appointment tomorrow and is suddenly alphabetising the spice rack.\n\nTry asking: \"Do you want company, distraction or quiet?\" The answer can change each time. Support lands better when it's chosen, not guessed. 🌿🧡",
+      "pillar": "trans_home",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2127153402081874259",
       "reply_id": null
     }
   ],
