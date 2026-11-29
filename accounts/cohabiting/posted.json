@@ -1,5 +1,5 @@
 {
-  "counter": 26,
+  "counter": 27,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -259,6 +259,16 @@
       "product": null,
       "community": null,
       "thread_id": "2127085628139729049",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-29T18:31:06+00:00",
+      "text": "Before the first visit, the first holiday or the first chat with a landlord, agree on:\n\nWho is out to whom, and who tells what?\nWhat do we say if a neighbour asks about us?\nWhich family visits need a plan?\nWhat is our signal for \"let's take a break\"? 🏡💚",
+      "pillar": "lgbtq_home",
+      "format": "checklist",
+      "product": null,
+      "community": null,
+      "thread_id": "2127108104688922850",
       "reply_id": null
     }
   ],
