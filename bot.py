@@ -280,7 +280,12 @@ def generate(pillar, fmt, product, state):
     for attempt in range(1, 4):
         prompt = user if not problem else f"{user}\n\nYour previous attempt was rejected: {problem}. Fix it."
         try:
-            out = parse_json(call_claude(system, prompt))
+            raw = call_claude(system, prompt)
+            try:
+                out = parse_json(raw)
+            except (ValueError, json.JSONDecodeError):
+                log("model said: " + " ".join(raw.split())[:300])
+                raise
         except (ValueError, json.JSONDecodeError) as exc:
             problem = f"invalid JSON ({exc})"
             log(f"attempt {attempt}: {problem}")
@@ -476,7 +481,28 @@ def run_account():
 
     if not DRY_RUN:
         check_creds()
-    post, reply_intro = generate(pillar, fmt, product, state)
+    try:
+        post, reply_intro = generate(pillar, fmt, product, state)
+    except RuntimeError as exc:
+        # One theme/format pair can keep failing (and the plan repeats every run):
+        # try two other pairs before giving up, so one bad combination never blocks the account.
+        log(f"{exc}; trying another theme and format")
+        rng = random.Random()
+        tried = {(pillar["id"], fmt["id"])}
+        for _ in range(2):
+            pillars = [p for p in CONFIG["pillars"] if p["id"] != pillar["id"]] or CONFIG["pillars"]
+            pillar, fmt = rng.choice(pillars), rng.choice(CONFIG["formats"])
+            if (pillar["id"], fmt["id"]) in tried:
+                continue
+            tried.add((pillar["id"], fmt["id"]))
+            log(f"retry | theme: {pillar['id']} | format: {fmt['id']}")
+            try:
+                post, reply_intro = generate(pillar, fmt, product, state)
+                break
+            except RuntimeError as exc2:
+                log(str(exc2))
+        else:
+            raise
     reply = build_reply(reply_intro, product) if product else ""
     log("\n--- POST ---\n" + post)
     if reply:
