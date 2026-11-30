@@ -1,5 +1,5 @@
 {
-  "model": "claude-sonnet-5-5",
+  "model": "claude-haiku-5-5",
   "active_hours_utc": {
     "start": 12,
     "end": 24
