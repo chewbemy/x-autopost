@@ -1,5 +1,5 @@
 {
-  "counter": 32,
+  "counter": 33,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -320,6 +320,16 @@
       "community": null,
       "thread_id": "2127433018067611934",
       "reply_id": "2127433019149656367"
+    },
+    {
+      "date": "2026-11-30T17:31:00+00:00",
+      "text": "Myth: the first months together should feel easy and natural.\n\nTruth: most couples hit friction around week three, when the boxes are gone and every habit shows. Try a 90-day trial rule: \"Let's test this for three months, then tweak it.\" 🏡🔑",
+      "pillar": "first_months",
+      "format": "myth",
+      "product": null,
+      "community": null,
+      "thread_id": "2127455367722389992",
+      "reply_id": null
     }
   ],
   "started": "2026-11-24"
