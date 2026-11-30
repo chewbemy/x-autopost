@@ -1,5 +1,5 @@
 {
-  "counter": 33,
+  "counter": 34,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -350,6 +350,17 @@
       "product": null,
       "community": null,
       "thread_id": "2127463020976595225",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-30T20:01:34+00:00",
+      "text": "I · The Magician\n\nYour sign to stop waiting: The Magician, the card of willpower.\n\nA little magic for your feed. 💜 ✨ 🔮",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_magician",
+      "product": null,
+      "community": null,
+      "thread_id": "2127493256590000372",
       "reply_id": null
     }
   ],
