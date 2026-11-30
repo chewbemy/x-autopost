@@ -1,5 +1,5 @@
 {
-  "counter": 31,
+  "counter": 32,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -310,6 +310,16 @@
       "community": null,
       "thread_id": "2127372512652890601",
       "reply_id": null
+    },
+    {
+      "date": "2026-11-30T16:02:12+00:00",
+      "text": "Common mistake: treating every sleep-schedule clash as a character flaw.\n\nThe fix: one of you is an early bird, one a night owl. Agree on a quiet-hours kit: a bedside lamp, earbuds, clothes laid out the night before. Two schedules, one calm bedroom. 🌿🔑",
+      "pillar": "space",
+      "format": "mistake",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "2127433018067611934",
+      "reply_id": "2127433019149656367"
     }
   ],
   "started": "2026-11-24"
