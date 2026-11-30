@@ -216,22 +216,32 @@ def build_prompt(pillar, fmt, product, recent_texts):
 
 
 def call_claude(system, user):
+    """One Claude call. Extended thinking is switched off and max_tokens leaves room for the
+    JSON: with thinking on, the model sometimes spent all 600 tokens thinking and returned
+    no text (stop_reason=max_tokens), which failed every run in the afternoon."""
     model = os.environ.get("ANTHROPIC_MODEL") or CONFIG["model"]
-    resp = requests.post(
-        "https://api.anthropic.com/v1/messages",
-        headers={
-            "x-api-key": os.environ["ANTHROPIC_API_KEY"],
-            "anthropic-version": "2023-06-01",
-            "content-type": "application/json",
-        },
-        json={
-            "model": model,
-            "max_tokens": 600,
-            "system": system,
-            "messages": [{"role": "user", "content": user}],
-        },
-        timeout=90,
-    )
+    payload = {
+        "model": model,
+        "max_tokens": 1500,
+        "thinking": {"type": "disabled"},
+        "system": system,
+        "messages": [{"role": "user", "content": user}],
+    }
+    headers = {
+        "x-api-key": os.environ["ANTHROPIC_API_KEY"],
+        "anthropic-version": "2023-06-01",
+        "content-type": "application/json",
+    }
+    resp = None
+    for attempt in range(3):
+        resp = requests.post("https://api.anthropic.com/v1/messages", headers=headers, json=payload, timeout=90)
+        if resp.status_code == 400 and "thinking" in resp.text and "thinking" in payload:
+            payload.pop("thinking")  # model does not accept the field: send it without
+            continue
+        if resp.status_code in (429, 500, 502, 503, 529):
+            time.sleep(10 * (attempt + 1))  # overloaded or rate limited: wait and retry
+            continue
+        break
     if resp.status_code != 200:
         raise RuntimeError(f"Claude API error {resp.status_code}: {resp.text[:500]}")
     data = resp.json()
