@@ -1,5 +1,5 @@
 {
-  "counter": 30,
+  "counter": 31,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -299,6 +299,16 @@
       "product": null,
       "community": null,
       "thread_id": "2127176049595171100",
+      "reply_id": null
+    },
+    {
+      "date": "2026-11-30T12:01:46+00:00",
+      "text": "A tiny system for sharing a small home:\n\n1. Each of you picks one spot that is yours: a chair, a desk corner, half the sofa.\n2. Agree on a signal for \"please don't talk to me for an hour\". Headphones work well.\n3. Honour it without asking why. 🏡🌿",
+      "pillar": "space",
+      "format": "system",
+      "product": null,
+      "community": null,
+      "thread_id": "2127372512652890601",
       "reply_id": null
     }
   ],
