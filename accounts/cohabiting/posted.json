@@ -1,5 +1,5 @@
 {
-  "counter": 38,
+  "counter": 39,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -379,6 +379,16 @@
       "product": null,
       "community": null,
       "thread_id": "2127734844671074718",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T13:30:56+00:00",
+      "text": "Common mistake: letting one partner's name, pronouns or mail sit in a dozen places without asking how it feels.\n\nThe fix: ask, \"Whose name is on the post, the bills and the door, and does that feel right to both of us?\" Then fix one spot this week. 🏡🧡",
+      "pillar": "trans_home",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "2127757340464103889",
       "reply_id": null
     }
   ],
