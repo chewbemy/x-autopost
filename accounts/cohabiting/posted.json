@@ -1,5 +1,5 @@
 {
-  "counter": 40,
+  "counter": 41,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -400,6 +400,16 @@
       "community": null,
       "thread_id": "2127780042616779221",
       "reply_id": "2127780043971596416"
+    },
+    {
+      "date": "2026-12-01T16:31:04+00:00",
+      "text": "Four things to agree on before moving in:\n\nWhich corner is each of yours?\nWhat does a closed door mean?\nHow much notice for friends dropping by?\nWho gets the quiet hour after work? 🏡🌿",
+      "pillar": "space",
+      "format": "checklist",
+      "product": null,
+      "community": null,
+      "thread_id": "2127802672619348019",
+      "reply_id": null
     }
   ],
   "started": "2026-11-24"
