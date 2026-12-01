@@ -452,8 +452,16 @@ def run_visual(state, now):
     log(f"Post #{counter} | VIDEO {subject['key']}\n\n--- CAPTION ---\n{best}")
     path = Path("/tmp") / f"x-{ACCOUNT_ID}-{subject['key'].replace(':', '-')}.mp4"
     t0 = time.time()
-    render.render(subject, rng.randrange(10 ** 9), str(path))
-    log(f"Rendered {path.name} in {time.time() - t0:.0f}s ({path.stat().st_size // 1024} KB)")
+    library = vis.get("library") or {}
+    if subject["key"] in library:
+        # pre-rendered engraving v4 video (gold on violet), already hosted: just download it
+        r = requests.get(library[subject["key"]], timeout=60)
+        r.raise_for_status()
+        path.write_bytes(r.content)
+        log(f"Library video {subject['key']} ({len(r.content) // 1024} KB)")
+    else:
+        render.render(subject, rng.randrange(10 ** 9), str(path))
+        log(f"Rendered {path.name} in {time.time() - t0:.0f}s ({path.stat().st_size // 1024} KB)")
     if DRY_RUN:
         log("\nDRY_RUN=1: nothing published, state not saved.")
         return 0
