@@ -1,5 +1,5 @@
 {
-  "counter": 44,
+  "counter": 45,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -439,6 +439,16 @@
       "product": null,
       "community": null,
       "thread_id": "2127870623682535780",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T22:30:59+00:00",
+      "text": "Chores without scoreboards, in three steps:\n\n1. Each of you lists the jobs at home, then marks what you enjoy, tolerate or dread.\n2. Split by that list, not by who usually does it.\n3. Check in once a month. Swap what feels off. 🏡🌿",
+      "pillar": "chores",
+      "format": "system",
+      "product": null,
+      "community": null,
+      "thread_id": "2127893247095955586",
       "reply_id": null
     }
   ],
