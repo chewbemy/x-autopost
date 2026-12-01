@@ -1,5 +1,5 @@
 {
-  "counter": 37,
+  "counter": 38,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -369,6 +369,16 @@
       "product": null,
       "community": null,
       "thread_id": "2127545937337950326",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T12:01:33+00:00",
+      "text": "Small fights grow when you let them sit. A simple system:\n\n1. Keep a shared note on your phone for annoyances.\n2. Each Sunday, read it together and pick one to talk through.\n3. Open gently: \"Tiny thing, not a crisis. Can we talk for five minutes?\" 🌿🔑",
+      "pillar": "communication",
+      "format": "system",
+      "product": null,
+      "community": null,
+      "thread_id": "2127734844671074718",
       "reply_id": null
     }
   ],
