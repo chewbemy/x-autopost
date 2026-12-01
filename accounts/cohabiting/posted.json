@@ -1,5 +1,5 @@
 {
-  "counter": 42,
+  "counter": 43,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -419,6 +419,16 @@
       "product": null,
       "community": null,
       "thread_id": "2127825467566911668",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T19:30:54+00:00",
+      "text": "Tuesday, 6pm. Nobody has decided dinner. Someone says \"whatever\", someone says \"whatever\" back, and it's toast again.\n\nTry choosing two dinners on Sunday, not seven. The rest stays loose. Less planning, far fewer toast nights. 🌿",
+      "pillar": "food",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2127847926894383589",
       "reply_id": null
     }
   ],
