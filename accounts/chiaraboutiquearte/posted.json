@@ -1,5 +1,5 @@
 {
-  "counter": 37,
+  "counter": 38,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -394,6 +394,17 @@
       "product": null,
       "community": null,
       "thread_id": "2127765075838591422",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-01T16:01:33+00:00",
+      "text": "Waning Crescent\n\nUnder the Waning Crescent, give your energy to rest. 🔮 🌟",
+      "pillar": "visual:moon",
+      "format": "video",
+      "subject": "moon:waning_crescent",
+      "product": null,
+      "community": null,
+      "thread_id": "2127795244884447554",
       "reply_id": null
     }
   ],
