@@ -1,5 +1,5 @@
 {
-  "counter": 39,
+  "counter": 40,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -390,6 +390,16 @@
       "community": null,
       "thread_id": "2127757340464103889",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-01T15:01:09+00:00",
+      "text": "Myth: splitting money 50/50 is the only fair way to share rent and bills.\n\nTruth: equal isn't always fair. Sit down once, look at what each of you earns and needs, then pick a split you both call fair. Check it again in three months. 🧡🔑",
+      "pillar": "money",
+      "format": "myth",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "2127780042616779221",
+      "reply_id": "2127780043971596416"
     }
   ],
   "started": "2026-11-24"
