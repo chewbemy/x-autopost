@@ -1,5 +1,5 @@
 {
-  "counter": 46,
+  "counter": 47,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -493,6 +493,17 @@
       "product": null,
       "community": null,
       "thread_id": "2128217925920100503",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T22:01:10+00:00",
+      "text": "V · The Hierophant\n\n💫 Pull this card and breathe. Wisdom, tradition, guidance.\n\nHold onto this energy today. ✨",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_hierophant",
+      "product": null,
+      "community": null,
+      "thread_id": "2128248134325489675",
       "reply_id": null
     }
   ],
