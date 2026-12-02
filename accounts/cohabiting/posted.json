@@ -1,5 +1,5 @@
 {
-  "counter": 48,
+  "counter": 49,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -480,6 +480,16 @@
       "community": null,
       "thread_id": "2128142472106885129",
       "reply_id": "2128142473738571797"
+    },
+    {
+      "date": "2026-12-02T16:30:58+00:00",
+      "text": "Four things to agree on before or after moving in:\n\nWhose name goes on post, bills and the door?\nWhat does a closed door mean?\nWho handles appointments, and do you want company or quiet?\nWhat do we say when guests ask about us? 🏡🌿",
+      "pillar": "trans_home",
+      "format": "checklist",
+      "product": null,
+      "community": null,
+      "thread_id": "2128165035939971167",
+      "reply_id": null
     }
   ],
   "started": "2026-11-24"
