@@ -1,5 +1,5 @@
 {
-  "counter": 47,
+  "counter": 48,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -470,6 +470,16 @@
       "community": null,
       "thread_id": "2128119728845541664",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-02T15:01:19+00:00",
+      "text": "Myth: if you're both calm, you'll never need a 'let's talk' moment.\n\nTruth: calm couples still build up small annoyances. Keep a shared phone note for tiny things. Read it together on Sunday and pick one to talk through. 🌿🔑",
+      "pillar": "communication",
+      "format": "myth",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "2128142472106885129",
+      "reply_id": "2128142473738571797"
     }
   ],
   "started": "2026-11-24"
