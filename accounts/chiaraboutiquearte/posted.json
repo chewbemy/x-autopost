@@ -1,5 +1,5 @@
 {
-  "counter": 44,
+  "counter": 45,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -471,6 +471,17 @@
       "product": null,
       "community": null,
       "thread_id": "2128157616379494487",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T18:01:25+00:00",
+      "text": "Full Moon\n\nSmall Full Moon ritual: light a candle and write one line about illumination.\n\n💜💫",
+      "pillar": "visual:moon",
+      "format": "video",
+      "subject": "moon:full_moon",
+      "product": null,
+      "community": null,
+      "thread_id": "2128187797949591629",
       "reply_id": null
     }
   ],

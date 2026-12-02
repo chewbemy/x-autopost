@@ -1,5 +1,5 @@
 {
-  "counter": 49,
+  "counter": 50,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -489,6 +489,16 @@
       "product": null,
       "community": null,
       "thread_id": "2128165035939971167",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T18:01:28+00:00",
+      "text": "Not this: \"Why did you spend that? We agreed on a budget.\"\n\nSay this instead: \"I saw the card charge and got a bit worried. Can we look at our shared goals together?\"\n\nThe first one opens a trial. The second opens a plan. 🔑🧡",
+      "pillar": "money",
+      "format": "script",
+      "product": null,
+      "community": null,
+      "thread_id": "2128187810779910618",
       "reply_id": null
     }
   ],
