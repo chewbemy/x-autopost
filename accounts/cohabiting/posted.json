@@ -1,5 +1,5 @@
 {
-  "counter": 50,
+  "counter": 51,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -499,6 +499,16 @@
       "product": null,
       "community": null,
       "thread_id": "2128187810779910618",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T19:31:00+00:00",
+      "text": "Common mistake: judging your new home after week three.\n\nThe fix: call it a trial. \"Let's test this for 90 days, then tweak it.\" Most new habits feel clumsy before they feel normal. Give them room to settle. 🌿🔑",
+      "pillar": "first_months",
+      "format": "mistake",
+      "product": null,
+      "community": null,
+      "thread_id": "2128210343692304418",
       "reply_id": null
     }
   ],
