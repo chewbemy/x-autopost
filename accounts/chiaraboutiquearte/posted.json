@@ -1,5 +1,5 @@
 {
-  "counter": 45,
+  "counter": 46,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -482,6 +482,17 @@
       "product": null,
       "community": null,
       "thread_id": "2128187797949591629",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T20:01:08+00:00",
+      "text": "VIII · Strength\n\nAffirmation from Strength: “I welcome courage into my life.”\n\nPause here for a moment.\n\n💜",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:strength",
+      "product": null,
+      "community": null,
+      "thread_id": "2128217925920100503",
       "reply_id": null
     }
   ],
