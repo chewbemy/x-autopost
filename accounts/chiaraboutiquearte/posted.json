@@ -1,5 +1,5 @@
 {
-  "counter": 41,
+  "counter": 42,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -438,6 +438,17 @@
       "product": null,
       "community": null,
       "thread_id": "2127885850528862230",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T12:01:24+00:00",
+      "text": "Ursa Major\n\nTonight's star story is Ursa Major, the great bear that has guided travellers home for thousands of years.\n\nSend it to someone who needs the reminder. 🌟 🔮",
+      "pillar": "visual:constellation",
+      "format": "video",
+      "subject": "const:ursa_major",
+      "product": null,
+      "community": null,
+      "thread_id": "2128097194586640471",
       "reply_id": null
     }
   ],

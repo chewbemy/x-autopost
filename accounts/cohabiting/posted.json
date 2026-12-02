@@ -1,5 +1,5 @@
 {
-  "counter": 45,
+  "counter": 46,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -449,6 +449,16 @@
       "product": null,
       "community": null,
       "thread_id": "2127893247095955586",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-02T12:01:28+00:00",
+      "text": "Chore charts on the fridge work until they don't. Try this instead:\n\n1. Each of you lists the jobs, then marks each one: enjoy, tolerate or dread.\n2. Sunday evening, swap one dread job each.\n3. Whoever spots a task first, owns it to the end. 🏡🔑",
+      "pillar": "chores",
+      "format": "system",
+      "product": null,
+      "community": null,
+      "thread_id": "2128097211976163360",
       "reply_id": null
     }
   ],
