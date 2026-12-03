@@ -1,5 +1,5 @@
 {
-  "counter": 51,
+  "counter": 52,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -548,6 +548,17 @@
       "product": null,
       "community": null,
       "thread_id": "2128550241213300941",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T20:01:08+00:00",
+      "text": "XII · The Hanged Man\n\n🌟 Keywords: surrender, new perspective, pause.",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_hanged_man",
+      "product": null,
+      "community": null,
+      "thread_id": "2128580314163261474",
       "reply_id": null
     }
   ],
