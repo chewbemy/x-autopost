@@ -1,5 +1,5 @@
 {
-  "counter": 58,
+  "counter": 59,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -579,6 +579,16 @@
       "product": null,
       "community": null,
       "thread_id": "2128550250725970391",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T19:31:01+00:00",
+      "text": "Payday. One of you stares at the banking app, the other asks what's wrong. \"Nothing.\" It's never nothing.\n\nTry this: each of you names your rent and bill share out loud, then check it still feels fair in three months. 🔑",
+      "pillar": "money",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2128572734879715369",
       "reply_id": null
     }
   ],
