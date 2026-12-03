@@ -1,5 +1,5 @@
 {
-  "counter": 56,
+  "counter": 57,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -560,6 +560,16 @@
       "community": null,
       "thread_id": "2128504863873228883",
       "reply_id": "2128504864963719448"
+    },
+    {
+      "date": "2026-12-03T16:30:58+00:00",
+      "text": "Say this instead of \"You always bring this up at the worst moment.\"\n\nTry: \"Can we talk about the money thing for five minutes? Is now okay?\"\n\nAsking first lowers the temperature before you even start. 🌿",
+      "pillar": "communication",
+      "format": "script",
+      "product": null,
+      "community": null,
+      "thread_id": "2128527421246689504",
+      "reply_id": null
     }
   ],
   "started": "2026-11-24"
