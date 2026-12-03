@@ -1,5 +1,5 @@
 {
-  "counter": 60,
+  "counter": 61,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -599,6 +599,16 @@
       "product": null,
       "community": null,
       "thread_id": "2128595410642190734",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T22:30:55+00:00",
+      "text": "Small flat, two people, one quiet hour. A simple system:\n\n1. Each of you claims one spot that's yours. A chair, a desk corner, half the sofa.\n2. Pick a signal for \"not now, I need an hour.\" Headphones on works.\n3. Honour it without asking why. 🏡🌿",
+      "pillar": "space",
+      "format": "system",
+      "product": null,
+      "community": null,
+      "thread_id": "2128618005609300145",
       "reply_id": null
     }
   ],
