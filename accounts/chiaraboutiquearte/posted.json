@@ -1,5 +1,5 @@
 {
-  "counter": 52,
+  "counter": 53,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -559,6 +559,17 @@
       "product": null,
       "community": null,
       "thread_id": "2128580314163261474",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T22:01:22+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\n✨ To every Gemini: you are playful and endlessly talkative. Never let anyone dim that. 🔮",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": null,
+      "thread_id": "2128610569079181389",
       "reply_id": null
     }
   ],
