@@ -1,5 +1,5 @@
 {
-  "counter": 49,
+  "counter": 50,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -526,6 +526,17 @@
       "product": null,
       "community": null,
       "thread_id": "2128489848130728271",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T16:01:31+00:00",
+      "text": "Last Quarter\n\nLet the Last Quarter remind you that every phase has a purpose.\n\nSend it to someone who needs the reminder.\n\n⭐",
+      "pillar": "visual:moon",
+      "format": "video",
+      "subject": "moon:last_quarter",
+      "product": null,
+      "community": null,
+      "thread_id": "2128520011492847814",
       "reply_id": null
     }
   ],
