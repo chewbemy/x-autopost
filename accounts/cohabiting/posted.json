@@ -1,5 +1,5 @@
 {
-  "counter": 53,
+  "counter": 54,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -529,6 +529,16 @@
       "product": null,
       "community": null,
       "thread_id": "2128255606922387917",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-03T12:01:37+00:00",
+      "text": "Sunday coffee in bed, no phones, one hour. Keep it that simple.\n\n1. Pick one ritual you already half-do.\n2. Make it the same day and time each week.\n3. Protect it for a month before you change anything. 🧡🌿",
+      "pillar": "rituals",
+      "format": "system",
+      "product": null,
+      "community": null,
+      "thread_id": "2128459638014120380",
       "reply_id": null
     }
   ],
