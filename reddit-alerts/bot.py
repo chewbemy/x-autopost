@@ -74,7 +74,12 @@ def strip_html(s):
 
 def fetch_rss():
     url = "https://www.reddit.com/r/%s/new/.rss?limit=100" % "+".join(SUBS)
-    code, body = http(url, headers={"Accept": "application/atom+xml"})
+    try:
+        code, body = http(url, headers={"Accept": "application/atom+xml"})
+    except urllib.error.HTTPError as e:
+        body = e.read()
+        if b"<feed" not in body[:500]:  # Reddit sometimes answers 404 with a valid feed
+            raise
     ns = {"a": "http://www.w3.org/2005/Atom"}
     root = ET.fromstring(body)
     posts = []
