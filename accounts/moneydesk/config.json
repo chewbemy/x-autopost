@@ -97,12 +97,12 @@
     {
       "id": "checklist",
       "name": "Checklist",
-      "brief": "a title line then 5 to 8 checklist lines starting with ☐"
+      "brief": "a title line then 4 to 5 checklist lines starting with ☐; whole post under 250 characters, each point 3 to 6 words"
     },
     {
       "id": "list",
       "name": "Numbered list",
-      "brief": "a title line then 5 to 7 numbered steps"
+      "brief": "a title line then 4 to 5 numbered steps; whole post under 250 characters, each point 3 to 6 words"
     },
     {
       "id": "truth",

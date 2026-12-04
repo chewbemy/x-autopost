@@ -100,7 +100,7 @@
     {
       "id": "list",
       "name": "Numbered list",
-      "brief": "a title line, then 5 to 8 very short numbered points (e.g. \"Lessons from year one of building:\"), each one line"
+      "brief": "a title line, then 4 to 5 very short numbered points (e.g. \"Lessons from year one of building:\"), each one line; whole post under 250 characters, each point 3 to 6 words"
     },
     {
       "id": "versus",
@@ -120,7 +120,7 @@
     {
       "id": "ideas_list",
       "name": "Ideas list",
-      "brief": "\"N things you could build with AI this weekend:\" followed by 5 to 7 numbered one-line ideas"
+      "brief": "\"N things you could build with AI this weekend:\" followed by 4 to 5 numbered one-line ideas; whole post under 250 characters, each point 3 to 6 words"
     },
     {
       "id": "question",

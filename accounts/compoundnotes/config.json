@@ -102,7 +102,7 @@
     {
       "id": "list",
       "name": "Numbered list",
-      "brief": "a title line, then 5 to 7 very short numbered points (e.g. 'Money rules I wish I knew at 20:')"
+      "brief": "a title line, then 4 to 5 very short numbered points (e.g. 'Money rules I wish I knew at 20:'); whole post under 250 characters, each point 3 to 6 words"
     },
     {
       "id": "versus",
