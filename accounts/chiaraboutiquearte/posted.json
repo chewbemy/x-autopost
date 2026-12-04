@@ -1,5 +1,5 @@
 {
-  "counter": 57,
+  "counter": 58,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -614,6 +614,17 @@
       "product": null,
       "community": null,
       "thread_id": "2128912507544744420",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T20:01:15+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\n⭐ Aquarius affirmation: “My difference is exactly what the world needs.” ✨ 🌟",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": null,
+      "thread_id": "2128942732001374281",
       "reply_id": null
     }
   ],
