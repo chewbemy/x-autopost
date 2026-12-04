@@ -1,5 +1,5 @@
 {
-  "counter": 55,
+  "counter": 56,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -592,6 +592,17 @@
       "product": null,
       "community": null,
       "thread_id": "2128852138113798241",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T16:01:32+00:00",
+      "text": "Mercury\n\nMercury, keeper of mind and words.\n\nLet this one stay with you tonight.\n\n🔮💜⭐",
+      "pillar": "visual:planet",
+      "format": "video",
+      "subject": "planet:mercury",
+      "product": null,
+      "community": null,
+      "thread_id": "2128882403829506360",
       "reply_id": null
     }
   ],
