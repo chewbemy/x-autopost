@@ -52,6 +52,9 @@ def delete(tid):
         return True
     r = call("DELETE", f"https://api.x.com/2/tweets/{tid}")
     if r.status_code == 200:
+        if not r.json().get("data", {}).get("deleted", False):
+            print(f"X dice NON cancellato {tid}: {r.text[:200]}", flush=True)
+            return False
         return True
     if r.status_code == 404:
         return True  # already gone
@@ -79,6 +82,16 @@ def main():
     swept = 0
     if me.status_code == 200:
         uid = me.json()["data"]["id"]
+        print(f"account collegato: @{me.json()['data'].get('username')} (id {uid})", flush=True)
+        if DRY:
+            import glob
+            for a in sorted(glob.glob(str(STATE.parent / "posted_archive_*.json")))[-1:]:
+                old = json.loads(Path(a).read_text(encoding="utf-8")).get("posts", [])[:5]
+                for p in old:
+                    tid = str(p.get("thread_id") or "")
+                    if tid:
+                        c = call("GET", f"https://api.x.com/2/tweets/{tid}", {"tweet.fields": "author_id"})
+                        print(f"controllo {tid}: {c.status_code} {c.text[:160]}", flush=True)
         token = None
         for _ in range(10):
             params = {"max_results": 100}
