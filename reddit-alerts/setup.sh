@@ -2,7 +2,7 @@
 # Subastis Reddit alerts - installazione sul server.
 # Uso: curl -sL <url> | bash -s TELEGRAM_BOT_TOKEN ANTHROPIC_API_KEY APIFY_TOKEN
 set -e
-TG="$1"; AK="$2"; AP="$3"
+TG="$1"; AK="$2"; AP="$3"; CHAT="$4"
 [ -z "$TG" ] && { echo "Manca il token del bot Telegram"; exit 1; }
 mkdir -p /opt/reddit-alerts && cd /opt/reddit-alerts
 cat > bot.py <<'PYEOF'
@@ -263,14 +263,15 @@ cat > config.json <<'CFEOF'
   "model": "claude-haiku-5-5"
 }
 CFEOF
-CHAT=$(grep -s '^TG_CHAT=' env | cut -d= -f2)
+[ -z "$CHAT" ] && CHAT=$(grep -s '^TG_CHAT=' env | cut -d= -f2)
 if [ -z "$CHAT" ]; then
+  curl -s "https://api.telegram.org/bot$TG/deleteWebhook" >/dev/null
   CHAT=$(curl -s "https://api.telegram.org/bot$TG/getUpdates" | python3 -c 'import sys,json
 d=json.load(sys.stdin).get("result",[])
 ids=[u["message"]["chat"]["id"] for u in d if u.get("message",{}).get("chat",{}).get("type")=="private"]
 print(ids[-1] if ids else "")')
 fi
-if [ -z "$CHAT" ]; then echo "ERRORE: scrivi /start al bot su Telegram dal tuo account e rilancia il comando."; exit 1; fi
+if [ -z "$CHAT" ]; then echo "ERRORE: non trovo la chat. Controlla che il token sia del bot a cui hai scritto /start, oppure aggiungi in fondo al comando il tuo ID Telegram (te lo dice @userinfobot)."; curl -s "https://api.telegram.org/bot$TG/getMe" | python3 -c "import sys,json;d=json.load(sys.stdin);print(\"Token del bot: @\"+d[\"result\"][\"username\"] if d.get(\"ok\") else \"TOKEN NON VALIDO\")"; exit 1; fi
 umask 077
 printf 'TG_TOKEN=%s\nTG_CHAT=%s\nANTHROPIC_API_KEY=%s\nAPIFY_TOKEN=%s\n' "$TG" "$CHAT" "$AK" "$AP" > env
 cat > /etc/systemd/system/reddit-alerts.service <<'SVEOF'
