@@ -161,8 +161,13 @@ signature. If not fit: empty>"}}"""
 
 def tg(method, **params):
     data = urllib.parse.urlencode(params).encode()
-    code, body = http(f"https://api.telegram.org/bot{TG_TOKEN}/{method}", data=data)
-    return json.loads(body)
+    try:
+        code, body = http(f"https://api.telegram.org/bot{TG_TOKEN}/{method}", data=data)
+        return json.loads(body)
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode(errors="replace")[:200]
+        log(f"Telegram {method} errore {e.code}: {detail}")
+        raise
 
 
 def esc(s):
@@ -214,7 +219,10 @@ def main():
     first_run = not seen
     blocked_since = 0
     last_apify = 0
-    tg("sendMessage", chat_id=TG_CHAT, text="✅ Subastis Reddit alerts attivo: %d subreddit, controllo ogni %d s." % (len(SUBS), POLL))
+    try:
+        tg("sendMessage", chat_id=TG_CHAT, text="✅ Subastis Reddit alerts attivo: %d subreddit, controllo ogni %d s." % (len(SUBS), POLL))
+    except Exception:
+        log("Messaggio di avvio non inviato: apri il bot su Telegram e premi Avvia (/start), poi riavvia il servizio.")
     while True:
         posts, source = None, "rss"
         try:
