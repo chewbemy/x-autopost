@@ -129,7 +129,7 @@
     }
   ],
   "products": [],
-  "enabled": false,
+  "enabled": true,
   "communities": [],
   "note": "Dec 4 2026: this X account (old cohabiting) is repurposed as ROAD TO UNICORN (startup/entrepreneurship). Folder id stays \"cohabiting\" so the GitHub secrets keep working. Turn enabled on once the handle is renamed."
 }
