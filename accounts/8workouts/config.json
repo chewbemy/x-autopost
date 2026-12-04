@@ -134,7 +134,7 @@
       "active": true
     }
   ],
-  "enabled": false,
+  "enabled": true,
   "communities": [],
   "note": "Dec 4 2026: 8workouts X, Gym Truths style + martial-arts movie questions. Enable after tokens are in GitHub secrets."
 }
