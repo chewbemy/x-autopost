@@ -1,4 +1,16 @@
 {
-  "counter": 0,
-  "posts": []
+  "counter": 1,
+  "posts": [
+    {
+      "date": "2026-12-04T17:55:43+00:00",
+      "text": "Leg day is the only day you walk up stairs like a 90-year-old\nand still show up the next week anyway\n\nThat's the whole program, honestly 💪",
+      "pillar": "gym_truths",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2128911138465161433",
+      "reply_id": null
+    }
+  ],
+  "started": "2026-12-04"
 }
