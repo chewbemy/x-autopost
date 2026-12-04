@@ -1,0 +1,53 @@
+name: X cleanup (cancella tutti i post di un account)
+
+on:
+  workflow_dispatch:
+    inputs:
+      account:
+        description: "Account da svuotare (es. cohabiting)"
+        type: string
+        required: true
+      dry_run:
+        description: "Solo prova: elenca senza cancellare"
+        type: boolean
+        default: true
+
+concurrency:
+  group: x-post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Cancella
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_TOKEN_COHABITING: ${{ secrets.X_TOKEN_COHABITING }}
+          X_TOKEN_SECRET_COHABITING: ${{ secrets.X_TOKEN_SECRET_COHABITING }}
+          X_TOKEN_CHIARABOUTIQUEARTE: ${{ secrets.X_TOKEN_CHIARABOUTIQUEARTE }}
+          X_TOKEN_SECRET_CHIARABOUTIQUEARTE: ${{ secrets.X_TOKEN_SECRET_CHIARABOUTIQUEARTE }}
+          ACCOUNT: ${{ inputs.account }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+        run: python cleanup.py
+      - name: Salva lo stato
+        if: always()
+        run: |
+          git config user.name "x-bot"
+          git config user.email "x-bot@users.noreply.github.com"
+          git add accounts/
+          if git diff --cached --quiet; then echo "Nessuna modifica."; else
+            git commit -m "cleanup: ${{ inputs.account }} $(date -u +%FT%H:%M)"
+            git pull --rebase
+            git push
+          fi
