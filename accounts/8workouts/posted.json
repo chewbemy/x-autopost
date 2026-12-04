@@ -1,5 +1,5 @@
 {
-  "counter": 1,
+  "counter": 2,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -9,6 +9,16 @@
       "product": null,
       "community": null,
       "thread_id": "2128911138465161433",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T22:01:02+00:00",
+      "text": "Martial-arts movie debate, go:\n1. Best fight scene ever filmed?\n2. Who wins a rematch?\n3. Most realistic choreography?\n4. Most rewatchable fight?\n5. Overrated or underrated?",
+      "pillar": "movie_questions",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2128972874354401583",
       "reply_id": null
     }
   ],
