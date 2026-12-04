@@ -1,0 +1,7 @@
+{
+  "subreddits": ["forhire", "slavelabour", "hiring", "freelance_forhire", "jobbit", "Entrepreneur", "smallbusiness", "automation", "SideProject", "Upwork", "RemoteJobs", "WorkOnline", "techjobs", "nocode"],
+  "job_subreddits": ["forhire", "slavelabour", "hiring", "freelance_forhire", "jobbit", "RemoteJobs", "WorkOnline", "techjobs"],
+  "poll_seconds": 120,
+  "apify_every_seconds": 600,
+  "model": "claude-haiku-5-5"
+}
