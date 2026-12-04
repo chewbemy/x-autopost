@@ -1,5 +1,5 @@
 {
-  "counter": 61,
+  "counter": 62,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -609,6 +609,16 @@
       "product": null,
       "community": null,
       "thread_id": "2128618005609300145",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-04T12:01:12+00:00",
+      "text": "Myth: good cooks plan every meal, and anything less means you're doing it wrong.\n\nTruth: two planned dinners a week is plenty. Let the rest stay loose with a shared base like rice, pasta or eggs. Less planning, fewer toast nights. 🧡🌿",
+      "pillar": "food",
+      "format": "myth",
+      "product": null,
+      "community": null,
+      "thread_id": "2128821923580682443",
       "reply_id": null
     }
   ],
