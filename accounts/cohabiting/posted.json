@@ -1,5 +1,5 @@
 {
-  "counter": 63,
+  "counter": 64,
   "posts": [
     {
       "date": "2026-11-24T17:48:44+00:00",
@@ -630,6 +630,16 @@
       "community": null,
       "thread_id": "2128844499246059817",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-04T15:01:07+00:00",
+      "text": "Not this: \"You never do the dishes, it's always me.\"\n\nSay this instead: \"I've noticed I'm doing the dishes most nights. Can we swap one job each this week and see how it feels?\"\n\nA swap is a test, not a verdict. 🏡🌿",
+      "pillar": "chores",
+      "format": "script",
+      "product": "free_printables",
+      "community": null,
+      "thread_id": "2128867200953967083",
+      "reply_id": "2128867202216415662"
     }
   ],
   "started": "2026-11-24"
