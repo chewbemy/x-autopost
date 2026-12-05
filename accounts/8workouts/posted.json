@@ -1,5 +1,5 @@
 {
-  "counter": 3,
+  "counter": 4,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -29,6 +29,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129184303385071870",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T15:01:04+00:00",
+      "text": "Versus, self-defense edition.\n\nThe hero who walks away from the bar fight\nvs\nthe hero who starts one for a laugh\n\nWhich one would you rather be in the movie?",
+      "pillar": "self_defense",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2129229574924091639",
       "reply_id": null
     }
   ],
