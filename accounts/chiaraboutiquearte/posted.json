@@ -1,5 +1,5 @@
 {
-  "counter": 60,
+  "counter": 61,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -647,6 +647,17 @@
       "product": null,
       "community": null,
       "thread_id": "2129184335484039306",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T14:01:10+00:00",
+      "text": "XVII · The Star\n\nToday's card carries three gifts: hope, renewal and healing.\n\n🌟💫💜",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_star",
+      "product": null,
+      "community": null,
+      "thread_id": "2129214499060138115",
       "reply_id": null
     }
   ],
