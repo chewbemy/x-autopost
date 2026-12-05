@@ -1,5 +1,5 @@
 {
-  "counter": 59,
+  "counter": 60,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -636,6 +636,17 @@
       "product": null,
       "community": null,
       "thread_id": "2128972965425393986",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T12:01:18+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\n💫 Sagittarius affirmation: “Every horizon I chase brings me closer to myself.” ✨",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": null,
+      "thread_id": "2129184335484039306",
       "reply_id": null
     }
   ],

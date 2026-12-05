@@ -1,5 +1,5 @@
 {
-  "counter": 2,
+  "counter": 3,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -19,6 +19,16 @@
       "product": null,
       "community": null,
       "thread_id": "2128965285138796914",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T12:01:19+00:00",
+      "text": "Every solo builder has an idea list longer than their year.\n\nBuilding the next idea feels like progress.\nGetting the first one to 10 paying users feels like work.\n\nPick one from the list. Ship it this month. 🦄",
+      "pillar": "ideas",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2129184340953407678",
       "reply_id": null
     }
   ],
