@@ -1,5 +1,5 @@
 {
-  "counter": 61,
+  "counter": 62,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -658,6 +658,17 @@
       "product": null,
       "community": null,
       "thread_id": "2129214499060138115",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T16:01:33+00:00",
+      "text": "Waxing Gibbous\n\nThree words for the Waxing Gibbous: refining, patience, trust.\n\nScreenshot it, set it as your wallpaper.\n\n⭐✨💫",
+      "pillar": "visual:moon",
+      "format": "video",
+      "subject": "moon:waxing_gibbous",
+      "product": null,
+      "community": null,
+      "thread_id": "2129244795126108587",
       "reply_id": null
     }
   ],
