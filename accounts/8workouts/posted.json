@@ -1,5 +1,5 @@
 {
-  "counter": 5,
+  "counter": 6,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -49,6 +49,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129274868835234074",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T21:01:03+00:00",
+      "text": "The guy who curls in the squat rack for 20 minutes\nand then asks why the rack is busy.\n\nThe rack is for squatting, friend. The dumbbells are over there 😤",
+      "pillar": "gym_truths",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2129320165217292585",
       "reply_id": null
     }
   ],

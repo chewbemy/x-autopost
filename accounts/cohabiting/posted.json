@@ -1,5 +1,5 @@
 {
-  "counter": 5,
+  "counter": 6,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -49,6 +49,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129274992902680978",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-05T21:01:04+00:00",
+      "text": "What's the most boring thing you built that ended up paying the bills?\n\nMine was a CSV importer. Nobody tweets about it. Customers stayed for it.\n\nBoring compounds. 🦄",
+      "pillar": "mindset",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "2129320170770575627",
       "reply_id": null
     }
   ],
