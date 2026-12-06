@@ -1,5 +1,5 @@
 {
-  "counter": 66,
+  "counter": 67,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -713,6 +713,17 @@
       "product": null,
       "community": null,
       "thread_id": "2129546668668293169",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T14:01:05+00:00",
+      "text": "Aries · Mar 21 – Apr 19\n\n💫 Aries in three words: bold, first to begin, fearless.\n\nPause here for a moment. ⭐ 🔮",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:aries",
+      "product": null,
+      "community": null,
+      "thread_id": "2129576865803235683",
       "reply_id": null
     }
   ],
