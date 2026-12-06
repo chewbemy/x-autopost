@@ -1,5 +1,5 @@
 {
-  "counter": 8,
+  "counter": 9,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -79,6 +79,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129584369174008231",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T17:01:04+00:00",
+      "text": "Versus, self-defense edition.\n\nThe guy who reads the room and leaves early\nvs\nthe guy who takes the bait for a laugh\n\nOne walks home. One gets a story nobody wants. Which one is the real hero? 😤",
+      "pillar": "self_defense",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2129622159576502476",
       "reply_id": null
     }
   ],

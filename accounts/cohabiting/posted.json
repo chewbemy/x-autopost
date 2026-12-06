@@ -1,5 +1,5 @@
 {
-  "counter": 8,
+  "counter": 9,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -79,6 +79,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129584388828450860",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T17:01:08+00:00",
+      "text": "Builder question: what's the one task you've handed to AI that you'd never go back from?\n\nMine was writing the first draft of every support reply. I still edit them, but I used to dread that inbox and now I don't.\n\nWhat's yours?",
+      "pillar": "ai_builders",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "2129622177683255541",
       "reply_id": null
     }
   ],
