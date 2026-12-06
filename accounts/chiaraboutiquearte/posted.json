@@ -1,5 +1,5 @@
 {
-  "counter": 67,
+  "counter": 68,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -724,6 +724,17 @@
       "product": null,
       "community": null,
       "thread_id": "2129576865803235683",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T16:01:08+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\n💜 To every Virgo: you are precise and quietly wise. Never let anyone dim that.\n\nScreenshot it, set it as your wallpaper. ✨",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": null,
+      "thread_id": "2129607078742282650",
       "reply_id": null
     }
   ],
