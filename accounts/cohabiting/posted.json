@@ -1,5 +1,5 @@
 {
-  "counter": 6,
+  "counter": 7,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -59,6 +59,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129320170770575627",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T12:01:08+00:00",
+      "text": "Solo founder with AI:\nprototype: 2 hours\nsupport replies: 1 afternoon\ncode review: 1 coffee\n\nSolo founder without AI:\nprototype: 2 weeks\nsupport replies: 1 life\ncode review: bold of you to ask\n\nTwist: the AI still asks me why it's broken. 🦄",
+      "pillar": "ai_builders",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2129546679510524146",
       "reply_id": null
     }
   ],

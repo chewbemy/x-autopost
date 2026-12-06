@@ -1,5 +1,5 @@
 {
-  "counter": 6,
+  "counter": 7,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -59,6 +59,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129320165217292585",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T12:00:59+00:00",
+      "text": "Martial-arts movie debate:\n1. Best fight scene ever filmed?\n2. Most rewatchable fight of all time?\n3. Which hero would win a rematch?\n4. Best hallway fight on film?\n5. Which sequel tops the original?",
+      "pillar": "movie_questions",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2129546643254981079",
       "reply_id": null
     }
   ],
