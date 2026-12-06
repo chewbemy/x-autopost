@@ -1,5 +1,5 @@
 {
-  "counter": 9,
+  "counter": 10,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -89,6 +89,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129622159576502476",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T19:30:54+00:00",
+      "text": "Martial-arts movie debate, go:\n1. Greatest one-take fight ever?\n2. Which fighter beats the other?\n3. Most underrated fight scene?\n4. Sequel better than the original?\n5. Hallway fight, yes or no?",
+      "pillar": "movie_questions",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2129659869363851335",
       "reply_id": null
     }
   ],

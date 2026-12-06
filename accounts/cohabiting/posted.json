@@ -1,5 +1,5 @@
 {
-  "counter": 9,
+  "counter": 10,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -89,6 +89,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129622177683255541",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T19:30:59+00:00",
+      "text": "Worst launch you've lived through?\n\nMine: I posted on a Friday night, got 3 visitors, and one was a bot that wanted my crypto wallet.\n\nWhat's yours? Bonus points for the one nobody saw coming.",
+      "pillar": "reality",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "2129659888393408986",
       "reply_id": null
     }
   ],
