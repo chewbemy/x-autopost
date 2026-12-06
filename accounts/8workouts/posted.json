@@ -1,5 +1,5 @@
 {
-  "counter": 7,
+  "counter": 8,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -69,6 +69,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129546643254981079",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T14:30:54+00:00",
+      "text": "Would that wall-run flying kick work on a real person, or only on the editor's timeline? Coaches have watched that scene more times than we admit. Be honest. 🎬",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2129584369174008231",
       "reply_id": null
     }
   ],
