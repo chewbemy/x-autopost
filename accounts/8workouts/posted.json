@@ -1,5 +1,5 @@
 {
-  "counter": 10,
+  "counter": 11,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -99,6 +99,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129659869363851335",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-06T22:01:00+00:00",
+      "text": "What I think I look like after a month of training:\nshoulders wide, jaw set, walking like a film hero\n\nWhat I actually look like:\nsore calves, one good rep, and a 5am alarm I already regret 🥋",
+      "pillar": "training",
+      "format": "expectation",
+      "product": null,
+      "community": null,
+      "thread_id": "2129697642204869011",
       "reply_id": null
     }
   ],
