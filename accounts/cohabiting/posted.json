@@ -1,5 +1,5 @@
 {
-  "counter": 14,
+  "counter": 15,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -139,6 +139,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129969496521572378",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T18:01:19+00:00",
+      "text": "First AI-built prototype.\n\nFriday, 2am. Asked the bot for a login page.\n\nIt gave me one. Then a second one. Then an apology.\n\nI deleted both and wrote it myself, badly.\n\nLesson: the AI drafts fast. You still own what ships. 🦄",
+      "pillar": "ai_builders",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2129999709582586076",
       "reply_id": null
     }
   ],

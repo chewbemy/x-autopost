@@ -1,5 +1,5 @@
 {
-  "counter": 14,
+  "counter": 15,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -139,6 +139,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129969466008023076",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T18:01:08+00:00",
+      "text": "Gym truth: the guy who curls in the squat rack for 20 minutes, then asks why it's busy.\n\nMartial-arts debate, same energy: which fight scene in film history would you rewatch every time it comes on TV? 🎬",
+      "pillar": "gym_truths",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2129999666188349921",
       "reply_id": null
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "counter": 74,
+  "counter": 75,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -801,6 +801,17 @@
       "product": null,
       "community": null,
       "thread_id": "2129969490435735948",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T18:01:17+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nWhat the stars gave Pisces: a heart that is creative and a mind that is dreamy.\n\nBreathe in, read it twice. ✨ ⭐",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": null,
+      "community": null,
+      "thread_id": "2129999702552932575",
       "reply_id": null
     }
   ],
