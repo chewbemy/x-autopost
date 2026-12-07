@@ -1,5 +1,5 @@
 {
-  "counter": 13,
+  "counter": 14,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -129,6 +129,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129939274149896646",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T16:01:08+00:00",
+      "text": "Versus, self-defense edition.\n\nThe fighter who sees trouble coming and walks the other way\nvs\nThe fighter who stays calm, keeps his hands up, and talks his way out\n\nOne gets to the next scene. The other gets a 20-minute dramatic speech. Who wins in real life?",
+      "pillar": "self_defense",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2129969466008023076",
       "reply_id": null
     }
   ],

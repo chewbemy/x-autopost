@@ -1,5 +1,5 @@
 {
-  "counter": 13,
+  "counter": 14,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -129,6 +129,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129939309512077631",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T16:01:15+00:00",
+      "text": "5 things you could build with AI this weekend:\n1. Receipt scanner for tiny side hustles\n2. Plain-English contract summariser\n3. Meeting notes to action items\n4. Sign-up flow that fixes typos\n5. Habit tracker that nags nicely 🦄",
+      "pillar": "mindset",
+      "format": "ideas_list",
+      "product": null,
+      "community": null,
+      "thread_id": "2129969496521572378",
       "reply_id": null
     }
   ],
