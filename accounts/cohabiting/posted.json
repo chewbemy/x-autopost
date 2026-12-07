@@ -1,5 +1,5 @@
 {
-  "counter": 15,
+  "counter": 16,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -149,6 +149,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129999709582586076",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T20:01:39+00:00",
+      "text": "Builder question: what's the bug that cost you a whole night and turned out to be one missing character?\n\nMine: a single semicolon, 4 hours, and a very quiet apology to my laptop.\n\nWhat's yours? 🦄",
+      "pillar": "reality",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "2130029994042626349",
       "reply_id": null
     }
   ],
