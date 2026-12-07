@@ -1,5 +1,5 @@
 {
-  "counter": 12,
+  "counter": 13,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -119,6 +119,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129909054201831618",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T14:01:10+00:00",
+      "text": "Real life check: the one-take hallway fight in those old martial-arts films. Would that footage survive a real opponent for 3 minutes, or just the editor's stopwatch? Coaches have watched it more times than we admit. 🎬",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2129939274149896646",
       "reply_id": null
     }
   ],

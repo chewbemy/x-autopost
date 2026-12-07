@@ -1,5 +1,5 @@
 {
-  "counter": 12,
+  "counter": 13,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -119,6 +119,16 @@
       "product": null,
       "community": null,
       "thread_id": "2129909090679672871",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T14:01:18+00:00",
+      "text": "Your idea list has 40 items.\nYou've started 3 of them.\nYou've finished 0.\n\nThe list feels like a plan.\nThe unfinished one is the actual business.",
+      "pillar": "ideas",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2129939309512077631",
       "reply_id": null
     }
   ],
