@@ -1,5 +1,5 @@
 {
-  "counter": 16,
+  "counter": 17,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -159,6 +159,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130029866540027962",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T22:01:05+00:00",
+      "text": "Gym truths, numbered:\n1. Leg day means crawling downstairs\n2. Squat rack is not a curl station\n3. Rest days are part of the plan\n4. Progress photos lie on Mondays\n5. Show up. Repeat. Win 💪",
+      "pillar": "gym_truths",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2130060052010610697",
       "reply_id": null
     }
   ],

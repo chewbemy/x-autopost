@@ -1,5 +1,5 @@
 {
-  "counter": 16,
+  "counter": 17,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -159,6 +159,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130029994042626349",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T22:01:15+00:00",
+      "text": "Founder funding path: revenue 0, runway 4 months, investors ask 'what's your traction?'\n\nBootstrapper: 40 paying users, profit 200 a month, sleeps 6 hours.\n\nSame startup. Different spreadsheet.\n\nTwist: the one with profit still gets told it's not ambitious enough. 🦄",
+      "pillar": "money",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2130060090652627161",
       "reply_id": null
     }
   ],
