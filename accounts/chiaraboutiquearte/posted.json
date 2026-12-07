@@ -1,5 +1,5 @@
 {
-  "counter": 71,
+  "counter": 72,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -768,6 +768,17 @@
       "product": null,
       "community": null,
       "thread_id": "2129697668880621800",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-07T12:01:11+00:00",
+      "text": "0 · The Fool\n\n💜 Your sign to stop waiting: The Fool, the card of new beginnings.\n\nWritten in the stars, delivered to you. ✨",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_fool",
+      "product": null,
+      "community": null,
+      "thread_id": "2129909079304778041",
       "reply_id": null
     }
   ],
