@@ -1,5 +1,5 @@
 {
-  "counter": 80,
+  "counter": 81,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -867,6 +867,17 @@
       "product": null,
       "community": null,
       "thread_id": "2130331897045622789",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T18:01:07+00:00",
+      "text": "IX · The Hermit\n\nKeywords: solitude, reflection, inner light.\n\nPause here for a moment.\n\n⭐💜",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_hermit",
+      "product": null,
+      "community": null,
+      "thread_id": "2130362049612173682",
       "reply_id": null
     }
   ],
