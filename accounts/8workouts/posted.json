@@ -1,5 +1,5 @@
 {
-  "counter": 23,
+  "counter": 24,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -230,6 +230,16 @@
       "community": null,
       "thread_id": "2130399752214790549",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T22:30:53+00:00",
+      "text": "Progress photos, honestly:\n\n1. Day one looks like a legend\n2. Week four looks like the same shirt\n3. Month three, people start asking\n4. Consistency does the heavy lifting\n5. Stop comparing. Keep lifting 💪",
+      "pillar": "gym_truths",
+      "format": "list",
+      "product": "free",
+      "community": null,
+      "thread_id": "2130429939421794509",
+      "reply_id": "2130429940843643367"
     }
   ],
   "started": "2026-12-04"
