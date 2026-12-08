@@ -1,5 +1,5 @@
 {
-  "counter": 19,
+  "counter": 20,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -189,6 +189,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130301682869297215",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T15:30:58+00:00",
+      "text": "Your tenth 'quick feature' is not progress.\n\nYour first customer who says 'I'd pay for this' is the business.\n\nYou can build forever. Selling is the scary part, and that's why we avoid it.",
+      "pillar": "lessons",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2130324264435716412",
       "reply_id": null
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "counter": 19,
+  "counter": 20,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -189,6 +189,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130301642998194591",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T15:30:57+00:00",
+      "text": "Self-defense movie debate: the hero who walks away from the bar fight is never the one who gets the sequel scene, but who actually wins in real life?\n\nI say the one who reads the room and leaves early. Which hero is your pick? 🎬",
+      "pillar": "self_defense",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2130324258974773614",
       "reply_id": null
     }
   ],
