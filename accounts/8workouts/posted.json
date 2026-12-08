@@ -1,5 +1,5 @@
 {
-  "counter": 17,
+  "counter": 18,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -170,6 +170,16 @@
       "community": null,
       "thread_id": "2130060052010610697",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-08T12:01:04+00:00",
+      "text": "Training truths, no fluff:\n\nAdd a little weight or a rep when you can. That's progressive overload.\n\nSleep is where the muscle gets built, not the gym.\n\nTechnique beats ego every single time.\n\nShow up on the boring days too. 💪",
+      "pillar": "training",
+      "format": "expectation",
+      "product": "free",
+      "community": null,
+      "thread_id": "2130271438686884026",
+      "reply_id": "2130271440368800129"
     }
   ],
   "started": "2026-12-04"
