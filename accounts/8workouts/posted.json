@@ -1,5 +1,5 @@
 {
-  "counter": 18,
+  "counter": 19,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -180,6 +180,16 @@
       "community": null,
       "thread_id": "2130271438686884026",
       "reply_id": "2130271440368800129"
+    },
+    {
+      "date": "2026-12-08T14:01:05+00:00",
+      "text": "Best fight scene ever filmed? Nobody agrees, and that's the fun part.\n\nMy vote: the staircase scene. Three minutes, zero cuts, and the hero still looks tired in the right way.\n\nYour pick? 🥋",
+      "pillar": "movie_questions",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2130301642998194591",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"

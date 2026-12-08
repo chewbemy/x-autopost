@@ -1,5 +1,5 @@
 {
-  "counter": 78,
+  "counter": 79,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -845,6 +845,17 @@
       "product": null,
       "community": null,
       "thread_id": "2130271465790431593",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T14:01:10+00:00",
+      "text": "XV · The Devil\n\n⭐ Keywords: attachment, shadow, liberation.\n\nYour daily dose of stardust.",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_devil",
+      "product": null,
+      "community": null,
+      "thread_id": "2130301665362190501",
       "reply_id": null
     }
   ],
