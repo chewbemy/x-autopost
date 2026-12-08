@@ -1,5 +1,5 @@
 {
-  "counter": 21,
+  "counter": 22,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -209,6 +209,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130354466864107735",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T19:01:15+00:00",
+      "text": "First real user. He emailed: 'Can the export do PDF?'\n\nI said yes.\n\nThat night I learned what a PDF actually is. 🦄\n\nLesson: the first 'can you add' is a gift. Say yes, then ship it.",
+      "pillar": "reality",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2130377181260058783",
       "reply_id": null
     }
   ],

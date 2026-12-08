@@ -1,5 +1,5 @@
 {
-  "counter": 21,
+  "counter": 22,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -209,6 +209,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130354462007206287",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T19:01:13+00:00",
+      "text": "Self-defense movie debate: which hero is the real one?\n\nThe guy who spots trouble, steps back, and walks out vs the guy who wants a dramatic speech before the fight starts.\n\nWhich one would you actually want to be in the film? 🎬",
+      "pillar": "self_defense",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2130377171931959543",
       "reply_id": null
     }
   ],
