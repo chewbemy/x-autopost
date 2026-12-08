@@ -1,5 +1,5 @@
 {
-  "counter": 81,
+  "counter": 82,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -878,6 +878,17 @@
       "product": null,
       "community": null,
       "thread_id": "2130362049612173682",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T20:01:13+00:00",
+      "text": "XVI · The Tower\n\nKeywords: sudden change, revelation, awakening.\n\n🌟🔮",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_tower",
+      "product": null,
+      "community": null,
+      "thread_id": "2130392271791005813",
       "reply_id": null
     }
   ],
