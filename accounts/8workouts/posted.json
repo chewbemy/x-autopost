@@ -1,5 +1,5 @@
 {
-  "counter": 22,
+  "counter": 23,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -219,6 +219,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130377171931959543",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-08T20:30:56+00:00",
+      "text": "Rewatch question for the film fans:\n\nWhich martial-arts movie has the fight scene you'd put on repeat, no matter how many times you've already seen it?\n\nWe've all got one that never gets old.",
+      "pillar": "movie_questions",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2130399752214790549",
       "reply_id": null
     }
   ],
