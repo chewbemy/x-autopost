@@ -1,5 +1,5 @@
 {
-  "counter": 85,
+  "counter": 86,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -922,6 +922,17 @@
       "product": null,
       "community": null,
       "thread_id": "2130664157984739639",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T16:01:14+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\nThe Gemini way of loving: endlessly talkative, playful, all in.\n\nBreathe in, read it twice.\n\n🌟🔮",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": null,
+      "thread_id": "2130694265445519835",
       "reply_id": null
     }
   ],
