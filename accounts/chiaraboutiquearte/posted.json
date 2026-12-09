@@ -1,5 +1,5 @@
 {
-  "counter": 88,
+  "counter": 89,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -955,6 +955,17 @@
       "product": null,
       "community": null,
       "thread_id": "2130754645433745560",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T22:01:29+00:00",
+      "text": "Mercury\n\nThree gifts of Mercury: mind, words, messages.\n\n🔮🌟",
+      "pillar": "visual:planet",
+      "format": "video",
+      "subject": "planet:mercury",
+      "product": null,
+      "community": null,
+      "thread_id": "2130784927645888715",
       "reply_id": null
     }
   ],
