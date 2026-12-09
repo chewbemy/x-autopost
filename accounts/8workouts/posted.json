@@ -1,5 +1,5 @@
 {
-  "counter": 28,
+  "counter": 29,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -279,6 +279,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130701769042710974",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T18:01:16+00:00",
+      "text": "Self-defense movie debate: which hero is the real one?\n\nThe one who spots trouble at the door and walks out, or the one who lets the bar fight start because he wants the last word?\n\nWhich hero would you actually want to be in the film? 🎬",
+      "pillar": "self_defense",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2130724473422671958",
       "reply_id": null
     }
   ],
