@@ -1,5 +1,5 @@
 {
-  "counter": 24,
+  "counter": 25,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -240,6 +240,16 @@
       "community": null,
       "thread_id": "2130429939421794509",
       "reply_id": "2130429940843643367"
+    },
+    {
+      "date": "2026-12-09T12:01:08+00:00",
+      "text": "Versus, gym edition.\n\nThe guy who curls in the squat rack for 20 minutes\nvs\nthe guy who leaves a 5 minute gap between sets\n\nOne is the rack hog. One is the reason the rack is busy. Who would you rather train next to? 😤",
+      "pillar": "gym_truths",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2130633842226503866",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"

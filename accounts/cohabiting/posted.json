@@ -1,5 +1,5 @@
 {
-  "counter": 24,
+  "counter": 25,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -239,6 +239,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130429946048786522",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T12:01:30+00:00",
+      "text": "5 small things to build with AI this month:\n1. Recipe scaler for meal-prep folks\n2. Pet vet visit tracker with reminders\n3. Bulk alt-text writer for shop photos\n4. Quote generator for handyman jobs\n5. Study flashcards from your notes 🦄",
+      "pillar": "ideas",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2130633935860212144",
       "reply_id": null
     }
   ],
