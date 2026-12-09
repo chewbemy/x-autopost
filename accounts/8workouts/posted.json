@@ -1,5 +1,5 @@
 {
-  "counter": 29,
+  "counter": 30,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -290,6 +290,16 @@
       "community": null,
       "thread_id": "2130724473422671958",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-09T19:30:58+00:00",
+      "text": "Leg day, honest version:\n\n1. Stairs become a personal enemy\n2. Sitting down needs a plan\n3. Walking like a penguin is normal\n4. Skipping it is worse\n5. Show up anyway 💪",
+      "pillar": "gym_truths",
+      "format": "list",
+      "product": "free",
+      "community": null,
+      "thread_id": "2130747047200334258",
+      "reply_id": "2130747048404177260"
     }
   ],
   "started": "2026-12-04"

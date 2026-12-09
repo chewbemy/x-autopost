@@ -1,5 +1,5 @@
 {
-  "counter": 29,
+  "counter": 30,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -289,6 +289,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130724561423352305",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T19:31:00+00:00",
+      "text": "Bootstrapper: profit 200, profit 200, profit 200, sleeps 6 hours, pays rent on the 1st\n\nFounder: 0, 0, 0, 0, \"we're on track for a hockey stick\"\n\nTwist: the one making money keeps getting asked if it's ambitious enough. 🦄",
+      "pillar": "money",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2130747057539273198",
       "reply_id": null
     }
   ],
