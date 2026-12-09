@@ -1,5 +1,5 @@
 {
-  "counter": 31,
+  "counter": 32,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -309,6 +309,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130769751089819768",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T22:30:55+00:00",
+      "text": "What I think I look like after one month of self-defense class:\nunbothered, calm, a human wall of awareness\n\nWhat I actually look like:\nlooking over my shoulder in the parking lot, clocking every exit, and walking away from the drama like the instructor said 😤",
+      "pillar": "self_defense",
+      "format": "expectation",
+      "product": null,
+      "community": null,
+      "thread_id": "2130792335877501301",
       "reply_id": null
     }
   ],
