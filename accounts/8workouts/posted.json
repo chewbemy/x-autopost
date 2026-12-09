@@ -1,5 +1,5 @@
 {
-  "counter": 26,
+  "counter": 27,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -259,6 +259,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130656447658635311",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T15:01:20+00:00",
+      "text": "Versus, real-life edition.\n\nThe spinning back kick off the rope\nvs\nthe boring jab, step, jab on the back foot\n\nOne needs a stunt coordinator and a lucky edit. One needs three rounds of drilling. Which one lands on a real guy who is also trying? 🎬",
+      "pillar": "movie_realism",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2130679192476115260",
       "reply_id": null
     }
   ],
