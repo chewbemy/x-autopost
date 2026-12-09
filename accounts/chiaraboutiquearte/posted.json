@@ -1,5 +1,5 @@
 {
-  "counter": 87,
+  "counter": 88,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -944,6 +944,17 @@
       "product": null,
       "community": null,
       "thread_id": "2130724552636338594",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T20:01:09+00:00",
+      "text": "XII · The Hanged Man\n\nYour sign to stop waiting: The Hanged Man, the card of surrender.\n\nScreenshot it, set it as your wallpaper. ⭐ 🔮",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_hanged_man",
+      "product": null,
+      "community": null,
+      "thread_id": "2130754645433745560",
       "reply_id": null
     }
   ],
