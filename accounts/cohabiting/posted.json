@@ -1,5 +1,5 @@
 {
-  "counter": 30,
+  "counter": 31,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -299,6 +299,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130747057539273198",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-09T21:01:12+00:00",
+      "text": "Lessons from year one of building:\n1. Rejection is just data\n2. Consistency beats bursts of genius\n3. Boring features keep customers\n4. Compounding is slow, then sudden\n5. Be patient with your own progress 🦄",
+      "pillar": "mindset",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2130769756131377629",
       "reply_id": null
     }
   ],

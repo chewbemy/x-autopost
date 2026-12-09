@@ -1,5 +1,5 @@
 {
-  "counter": 30,
+  "counter": 31,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -300,6 +300,16 @@
       "community": null,
       "thread_id": "2130747047200334258",
       "reply_id": "2130747048404177260"
+    },
+    {
+      "date": "2026-12-09T21:01:11+00:00",
+      "text": "Best one-take fight scene in martial-arts film history? Long unbroken takes, no cuts, the hero still breathing like a real person by the end.\n\nMine is the stairwell scene. Which one do you rewatch every time it's on? 🎬",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2130769751089819768",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"
