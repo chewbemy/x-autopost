@@ -1,5 +1,5 @@
 {
-  "counter": 36,
+  "counter": 37,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -360,6 +360,16 @@
       "community": null,
       "thread_id": "2131064144191242250",
       "reply_id": "2131064145537536363"
+    },
+    {
+      "date": "2026-12-10T18:01:13+00:00",
+      "text": "Movie training montage: one shirtless sprint up the stairs, sweat in slow motion, abs on cue.\n\nReal life: you wheeze, you grab the rail, you sit down at the top like a dropped sack. Would that footage make the cut? 🎬",
+      "pillar": "movie_realism",
+      "format": "expectation",
+      "product": null,
+      "community": null,
+      "thread_id": "2131086851822039120",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"

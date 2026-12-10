@@ -1,5 +1,5 @@
 {
-  "counter": 92,
+  "counter": 93,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -998,6 +998,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131056743111385501",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T18:01:22+00:00",
+      "text": "Scorpio · Oct 23 – Nov 21\n\nJournal prompt for Scorpio energy: What truth are you finally ready to look at?\n\nRead it, then close your eyes for three breaths. 💜 🔮",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:scorpio",
+      "product": null,
+      "community": null,
+      "thread_id": "2131086888211824821",
       "reply_id": null
     }
   ],
