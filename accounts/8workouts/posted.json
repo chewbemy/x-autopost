@@ -1,5 +1,5 @@
 {
-  "counter": 35,
+  "counter": 36,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -350,6 +350,16 @@
       "community": null,
       "thread_id": "2131041538377683244",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-10T16:31:00+00:00",
+      "text": "Martial-arts movie debate: the hero who spots trouble at the door and walks out early never gets the big fight scene. In real life, he's the one still standing at closing time.\n\nWhich film has the self-defense lesson you'd actually remember? 🎬",
+      "pillar": "self_defense",
+      "format": "hot_question",
+      "product": "free",
+      "community": null,
+      "thread_id": "2131064144191242250",
+      "reply_id": "2131064145537536363"
     }
   ],
   "started": "2026-12-04"

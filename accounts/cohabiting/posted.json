@@ -1,5 +1,5 @@
 {
-  "counter": 35,
+  "counter": 36,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -349,6 +349,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131041556283142475",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T16:31:02+00:00",
+      "text": "Bootstrapper: 0, 0, 0, \"it's a loss leader\"\n\nFounder with a deck: 0, 0, 0, \"we're pre-revenue, but the TAM is massive\"\n\nTwist: the TAM is still just a number. My bank balance is a number too, and it's the one that pays rent. 🦄",
+      "pillar": "money",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2131064152089055331",
       "reply_id": null
     }
   ],
