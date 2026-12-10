@@ -1,5 +1,5 @@
 {
-  "counter": 94,
+  "counter": 95,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1020,6 +1020,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131117093068152981",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T22:01:10+00:00",
+      "text": "Aquarius · Jan 20 – Feb 18\n\n💫 Aquarius season is a reminder to be original, even for a day. 🔮 💜",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:aquarius",
+      "product": null,
+      "community": null,
+      "thread_id": "2131147234305601984",
       "reply_id": null
     }
   ],
