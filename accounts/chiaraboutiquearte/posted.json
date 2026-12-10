@@ -1,5 +1,5 @@
 {
-  "counter": 90,
+  "counter": 91,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -977,6 +977,17 @@
       "product": null,
       "community": null,
       "thread_id": "2130996332022153231",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T14:01:15+00:00",
+      "text": "Sagittarius · Nov 22 – Dec 21\n\nSagittarius energy: adventurous, optimistic and always seeking meaning.\n\nKeep this one close.\n\n🌟🔮⭐",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:sagittarius",
+      "product": null,
+      "community": null,
+      "thread_id": "2131026458273341752",
       "reply_id": null
     }
   ],
