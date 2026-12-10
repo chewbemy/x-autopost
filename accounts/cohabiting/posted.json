@@ -1,5 +1,5 @@
 {
-  "counter": 33,
+  "counter": 34,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -329,6 +329,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130996342507860198",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T13:31:02+00:00",
+      "text": "3 things you could build with AI this weekend:\n1. Receipt sorter for side hustles\n2. Plain-English contract summariser\n3. Meeting notes into action items\n4. Support reply drafter from old tickets\n\nScope it small. Ship it Monday. 🦄",
+      "pillar": "ai_builders",
+      "format": "ideas_list",
+      "product": null,
+      "community": null,
+      "thread_id": "2131018854797078554",
       "reply_id": null
     }
   ],

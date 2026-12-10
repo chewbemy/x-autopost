@@ -1,5 +1,5 @@
 {
-  "counter": 33,
+  "counter": 34,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -329,6 +329,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130996232549957663",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T13:31:00+00:00",
+      "text": "Martial-arts movie debate, no fluff: which fight scene do you put on repeat, even though you know every move?\n\nMy answer changes depending on whether I've eaten. Yours?",
+      "pillar": "movie_questions",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2131018848308539674",
       "reply_id": null
     }
   ],
