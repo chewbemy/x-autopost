@@ -1,5 +1,5 @@
 {
-  "counter": 32,
+  "counter": 33,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -319,6 +319,16 @@
       "product": null,
       "community": null,
       "thread_id": "2130792340352880800",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T12:01:34+00:00",
+      "text": "Builder question: which tiny tool did you build with AI that you'd never have bothered with by hand?\n\nMine: a script that renames 300 product photos from my phone folder. Took 9 minutes. Saved my weekend.\n\nWhat's yours?",
+      "pillar": "ideas",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "2130996342507860198",
       "reply_id": null
     }
   ],
