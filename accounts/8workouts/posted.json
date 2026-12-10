@@ -1,5 +1,5 @@
 {
-  "counter": 38,
+  "counter": 39,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -379,6 +379,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131109425460961579",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T21:01:07+00:00",
+      "text": "Gym truth: the best fight scene in any martial-arts film is the one where the hero is clearly exhausted and still gets back up.\n\nAnything else is just choreography with a good soundtrack. Which one hits you hardest? 🥋",
+      "pillar": "movie_questions",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2131132122307965140",
       "reply_id": null
     }
   ],
