@@ -1,5 +1,5 @@
 {
-  "counter": 37,
+  "counter": 38,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -369,6 +369,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131086851822039120",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T19:30:55+00:00",
+      "text": "Versus, training edition.\n\nThe lifter who adds 2.5kg when the reps feel easy\nvs\nthe lifter still using the same weights since spring\n\nOne is progressing. One is decorating the bar. Who do you want on the next rep? 🥋",
+      "pillar": "training",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2131109425460961579",
       "reply_id": null
     }
   ],

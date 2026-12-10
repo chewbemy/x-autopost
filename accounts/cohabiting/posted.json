@@ -1,5 +1,5 @@
 {
-  "counter": 37,
+  "counter": 38,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -369,6 +369,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131086904913441073",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T19:30:57+00:00",
+      "text": "You can keep building the next idea.\n\nOr you can ask 5 real users what they struggle with, which feels scary.\n\nMost of us pick the feature. The feature feels like progress. The conversation is the actual job.",
+      "pillar": "lessons",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2131109432125772008",
       "reply_id": null
     }
   ],
