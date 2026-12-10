@@ -1,5 +1,5 @@
 {
-  "counter": 34,
+  "counter": 35,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -339,6 +339,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131018854797078554",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T15:01:14+00:00",
+      "text": "First hard no. A guy said the app was 'too basic for my team.'\n\nI spent the afternoon sulking, then wrote down what he actually needed.\n\nHe was right. It was too basic.\n\nLesson: a no tells you where the next version starts. 💡",
+      "pillar": "reality",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2131041556283142475",
       "reply_id": null
     }
   ],

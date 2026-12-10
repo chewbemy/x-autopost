@@ -1,5 +1,5 @@
 {
-  "counter": 34,
+  "counter": 35,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -339,6 +339,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131018848308539674",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T15:01:10+00:00",
+      "text": "Gym truths, quick list:\n1. Squat rack is not a curl station\n2. Your phone is not a spotter\n3. Rest days still count\n4. Ask before you hover\n5. Re-rack the plates 😤",
+      "pillar": "gym_truths",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2131041538377683244",
       "reply_id": null
     }
   ],
