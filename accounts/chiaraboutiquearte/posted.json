@@ -1,5 +1,5 @@
 {
-  "counter": 91,
+  "counter": 92,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -988,6 +988,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131026458273341752",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T16:01:35+00:00",
+      "text": "Try this tonight: before sleep, write a short letter from yourself one year ahead. Begin with 'Dear me, it happened.' Describe one ordinary morning, calmly, in past tense. Then close the notebook. 💜",
+      "pillar": "scripting",
+      "format": "tonight",
+      "product": null,
+      "community": null,
+      "thread_id": "2131056743111385501",
       "reply_id": null
     }
   ],
