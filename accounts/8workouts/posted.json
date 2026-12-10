@@ -1,5 +1,5 @@
 {
-  "counter": 39,
+  "counter": 40,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -389,6 +389,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131132122307965140",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-10T22:30:56+00:00",
+      "text": "Rewatch debate: which martial-arts fight scene would you put on repeat even though you know every move?\n\nFor me it's the stairwell brawl. Every hit looks like it hurts, and that's why it holds up.\n\nWhat's yours? 🎬",
+      "pillar": "movie_questions",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2131154728159682834",
       "reply_id": null
     }
   ],
