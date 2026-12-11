@@ -1,5 +1,5 @@
 {
-  "counter": 44,
+  "counter": 45,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -439,6 +439,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131426542647742873",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T18:01:03+00:00",
+      "text": "Movie debate: which martial-arts film has the fight scene you'd rewatch even after you know every move?\n\nFor me it's the stairwell brawl. Every hit looks like it hurts, and the hero still looks tired in the right way. Your pick? 🎬",
+      "pillar": "training",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2131449193801650607",
       "reply_id": null
     }
   ],

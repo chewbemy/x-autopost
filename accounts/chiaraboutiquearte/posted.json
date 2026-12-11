@@ -1,5 +1,5 @@
 {
-  "counter": 98,
+  "counter": 99,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1064,6 +1064,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131419117848813920",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T18:01:11+00:00",
+      "text": "Libra · Sep 23 – Oct 22\n\nDear Libra, your air nature is not too much. It is exactly enough.\n\nWritten in the stars, delivered to you. 🌟 💫 ⭐",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:libra",
+      "product": null,
+      "community": null,
+      "thread_id": "2131449230023684209",
       "reply_id": null
     }
   ],

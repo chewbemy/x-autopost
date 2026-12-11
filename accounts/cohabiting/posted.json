@@ -1,5 +1,5 @@
 {
-  "counter": 44,
+  "counter": 45,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -439,6 +439,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131426548591038543",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T18:01:13+00:00",
+      "text": "Builder question: what's one tiny tool you'd build with AI this weekend if five strangers said they'd pay for it?\n\nMine: turn a messy voice note into a clean shopping list. Small, a bit silly, probably too niche.\n\nWhat's yours?",
+      "pillar": "ideas",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "2131449238613528856",
       "reply_id": null
     }
   ],
