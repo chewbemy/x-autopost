@@ -1,5 +1,5 @@
 {
-  "counter": 41,
+  "counter": 42,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -410,6 +410,16 @@
       "community": null,
       "thread_id": "2131358642972561548",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T13:30:57+00:00",
+      "text": "Leg day, honest version:\n\nSquat rack is for squats.\nStairs become a personal enemy.\nRest days still count.\nRe-rack your plates.\nShow up anyway 💪",
+      "pillar": "gym_truths",
+      "format": "list",
+      "product": "free",
+      "community": null,
+      "thread_id": "2131381223377207473",
+      "reply_id": "2131381224715203004"
     }
   ],
   "started": "2026-12-04"

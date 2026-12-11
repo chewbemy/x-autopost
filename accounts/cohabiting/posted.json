@@ -1,5 +1,5 @@
 {
-  "counter": 41,
+  "counter": 42,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -409,6 +409,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131358686173954497",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T13:30:59+00:00",
+      "text": "Employee: 3k, 3k, 3k, paid on the 1st, sleeps 7 hours.\n\nBootstrapper: 0, 0, 0, \"it's basically a loss leader\"\n\nFounder with a deck: 0, 0, 0, \"the TAM is massive\"\n\nTwist: the deck is a number. So is my bank balance, and only one of them pays rent. 🦄",
+      "pillar": "money",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2131381231669404048",
       "reply_id": null
     }
   ],
