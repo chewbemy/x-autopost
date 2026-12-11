@@ -1,5 +1,5 @@
 {
-  "counter": 46,
+  "counter": 47,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -459,6 +459,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131471835112046987",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T21:01:24+00:00",
+      "text": "First customer. Wanted a CSV export.\n\nI built it in a weekend. He opened it, said 'the dates are all wrong.'\n\nI spent Monday in a spreadsheet, crying softly at the word 'timezone'. 🦄\n\nLesson: the first bug report is a customer staying. Fix it.",
+      "pillar": "reality",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2131494583410561439",
       "reply_id": null
     }
   ],
