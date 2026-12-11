@@ -1,5 +1,5 @@
 {
-  "counter": 95,
+  "counter": 96,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1031,6 +1031,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131147234305601984",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T12:01:22+00:00",
+      "text": "Cancer · Jun 21 – Jul 22\n\nCancer energy: intuitive, protective and deeply caring.\n\nWritten in the stars, delivered to you.\n\n🔮🌟",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:cancer",
+      "product": null,
+      "community": null,
+      "thread_id": "2131358679261663561",
       "reply_id": null
     }
   ],

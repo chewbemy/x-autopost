@@ -1,5 +1,5 @@
 {
-  "counter": 40,
+  "counter": 41,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -399,6 +399,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131154738574242119",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T12:01:24+00:00",
+      "text": "Launch day. 4 visitors. 3 were me, refreshing.\n\nA guy emailed: 'Can I see this in dark mode?'\n\nSaid 'not yet, tell me more.'\n\nHe did. That became next week's roadmap. ✨\n\nLesson: the first no is a map, not a verdict.",
+      "pillar": "reality",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2131358686173954497",
       "reply_id": null
     }
   ],
