@@ -1,5 +1,5 @@
 {
-  "counter": 97,
+  "counter": 98,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1053,6 +1053,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131388823972286941",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T16:01:32+00:00",
+      "text": "Last Quarter\n\n🔮 Last Quarter: a time for letting go, forgiveness, clearing.\n\nSend it to someone who needs the reminder. 🌟",
+      "pillar": "visual:moon",
+      "format": "video",
+      "subject": "moon:last_quarter",
+      "product": null,
+      "community": null,
+      "thread_id": "2131419117848813920",
       "reply_id": null
     }
   ],
