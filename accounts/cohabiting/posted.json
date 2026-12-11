@@ -1,5 +1,5 @@
 {
-  "counter": 43,
+  "counter": 44,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -429,6 +429,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131403980425089133",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T16:31:03+00:00",
+      "text": "You can keep building the next feature.\n\nOr you can ask five real users what's broken, which feels scary.\n\nMost of us pick the feature. Shipping is comfortable. Being told no is the job.",
+      "pillar": "lessons",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2131426548591038543",
       "reply_id": null
     }
   ],
