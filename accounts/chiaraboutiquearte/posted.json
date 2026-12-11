@@ -1,5 +1,5 @@
 {
-  "counter": 100,
+  "counter": 101,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1086,6 +1086,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131479457374564400",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T22:01:11+00:00",
+      "text": "Aries · Mar 21 – Apr 19\n\nRepeat after me, Aries: “I trust the fire that gets me started.”\n\nA little magic for your feed.\n\n✨",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:aries",
+      "product": null,
+      "community": null,
+      "thread_id": "2131509626575389043",
       "reply_id": null
     }
   ],
