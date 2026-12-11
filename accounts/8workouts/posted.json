@@ -1,5 +1,5 @@
 {
-  "counter": 47,
+  "counter": 48,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -470,6 +470,16 @@
       "community": null,
       "thread_id": "2131494571448373328",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-11T22:30:53+00:00",
+      "text": "Gym truths, numbered:\n\n1. Squat rack is for squats\n2. Stairs after leg day are the enemy\n3. Rest days count, sit down\n4. Re-rack your plates\n5. Consistency beats everything 💪",
+      "pillar": "gym_truths",
+      "format": "list",
+      "product": "free",
+      "community": null,
+      "thread_id": "2131517099721822686",
+      "reply_id": "2131517100992634956"
     }
   ],
   "started": "2026-12-04"

@@ -1,5 +1,5 @@
 {
-  "counter": 47,
+  "counter": 48,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -469,6 +469,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131494583410561439",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T22:30:56+00:00",
+      "text": "Bootstrapper: 200 profit, 200 profit, 200 profit, rent paid on the 1st\n\nFounder: 0, 0, 0, 0, \"we're pre-revenue but the story is huge\"\n\nTwist: the one with money in the bank still gets asked if it's ambitious enough. 🦄",
+      "pillar": "money",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2131517113953062960",
       "reply_id": null
     }
   ],
