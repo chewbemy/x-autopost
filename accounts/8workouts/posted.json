@@ -1,5 +1,5 @@
 {
-  "counter": 42,
+  "counter": 43,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -420,6 +420,16 @@
       "community": null,
       "thread_id": "2131381223377207473",
       "reply_id": "2131381224715203004"
+    },
+    {
+      "date": "2026-12-11T15:01:14+00:00",
+      "text": "Self-defense mindset, no fluff:\n\nSee trouble early. Step away early. Keep your voice calm and your feet ready.\n\nThe best fight is the one you talk your way out of 😤",
+      "pillar": "self_defense",
+      "format": "expectation",
+      "product": null,
+      "community": null,
+      "thread_id": "2131403944148517142",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"

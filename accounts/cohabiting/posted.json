@@ -1,5 +1,5 @@
 {
-  "counter": 42,
+  "counter": 43,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -419,6 +419,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131381231669404048",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-11T15:01:23+00:00",
+      "text": "Lessons from month one of building:\n1. Boring fixes keep customers\n2. Rejection is free research\n3. Progress arrives late, then suddenly\n4. Talk to users before feature four\n5. Patience is part of the product 🦄",
+      "pillar": "mindset",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2131403980425089133",
       "reply_id": null
     }
   ],
