@@ -1,5 +1,5 @@
 {
-  "counter": 49,
+  "counter": 50,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -489,6 +489,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131720985737060830",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T13:30:58+00:00",
+      "text": "Progressive overload is boring. Add a rep, add 2.5kg, do it again next week.\n\nSleep is where the muscle gets built. The gym just gets the credit.\n\nTechnique beats ego every single time 💪",
+      "pillar": "training",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2131743612962492461",
       "reply_id": null
     }
   ],
