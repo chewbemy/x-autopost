@@ -1,7 +1,13 @@
 {
-  "subreddits": ["forhire", "slavelabour", "hiring", "freelance_forhire", "jobbit", "Entrepreneur", "smallbusiness", "automation", "SideProject", "Upwork", "RemoteJobs", "WorkOnline", "techjobs", "nocode"],
-  "job_subreddits": ["forhire", "slavelabour", "hiring", "freelance_forhire", "jobbit", "RemoteJobs", "WorkOnline", "techjobs"],
+  "subreddits": ["forhire", "slavelabour", "hiring", "jobbit", "RemoteJobs", "WorkOnline", "techjobs",
+                 "Entrepreneur", "smallbusiness", "smallbusinessuk", "sweatystartup", "restaurantowners",
+                 "CleaningBusiness", "landscaping", "Contractor", "automation", "SideProject", "Upwork", "nocode",
+                 "freebies"],
+  "job_subreddits": ["forhire", "slavelabour", "hiring", "jobbit", "RemoteJobs", "WorkOnline", "techjobs"],
+  "freebie_subreddits": ["freebies"],
   "poll_seconds": 120,
-  "apify_every_seconds": 600,
+  "apify_every_seconds": 3600,
+  "apify_max_per_sub": 40,
+  "active_from_hour": 8,
   "model": "claude-haiku-5-5"
 }

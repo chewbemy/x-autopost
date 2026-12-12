@@ -25,7 +25,9 @@ STATE = DIR / "seen.json"
 CONF = json.loads((DIR / "config.json").read_text(encoding="utf-8"))
 SUBS = CONF["subreddits"]
 POLL = int(CONF.get("poll_seconds", 120))
-APIFY_EVERY = int(CONF.get("apify_every_seconds", 600))
+APIFY_EVERY = int(CONF.get("apify_every_seconds", 3600))
+ACTIVE_FROM = int(CONF.get("active_from_hour", 8))  # Apify only from this hour (Europe/Madrid) to midnight
+FREEBIE_SUBS = {s.lower() for s in CONF.get("freebie_subreddits", [])}
 MODEL = CONF.get("model", "claude-haiku-5-5")
 UA = "Mozilla/5.0 (X11; Linux x86_64) subastis-alerts/1.0"
 
@@ -38,6 +40,11 @@ OFFER = re.compile(r"\[\s*(for\s*hire|offer|offering)\s*\]|^for hire\b", re.I)
 HIRING = re.compile(r"\[\s*(hiring|task|request|paid|job)\s*\]|\bhiring\b|\blooking for (a|an|someone|somebody|freelancer|developer|dev)\b|\bneed (a|an|someone|somebody|help)\b|\bwill pay\b|\bpaying\b|\bcan (someone|anyone) (build|make|create|help)\b|\bwho can (build|make|create)\b|\b(budget|bounty)\b", re.I)
 TECH = re.compile(r"\bbots?\b|automat|scrap|crawler|\bscript|python|javascript|node\.?js|telegram|discord|\bai\b|\bgpt\b|\bllm\b|chatbot|claude|openai|website|web ?site|web ?app|landing page|shopify|wordpress|webflow|\bapi\b|excel|google sheets?|spreadsheet|zapier|\bn8n\b|make\.com|integration|data entry|extension|\bapp\b|\bsaas\b|dashboard|video edit|thumbnail|content", re.I)
 JOB_SUBS = {s.lower() for s in CONF.get("job_subreddits", [])}
+# people asking for recommendations: "anyone got recommendations for ..." and close variants
+REC = re.compile(r"\bany(one|body|1)\s+(got|have|has)\s+(any\s+)?(recommendations?|recs?|suggestions?)\b|\bany\s+(recommendations?|recs?|suggestions?)\s+(for|on)\b|\bcan\s+(any(one|body)|someone|somebody)\s+recommend\b|\blooking\s+for\s+(a\s+)?(recommendations?|recs?|suggestions?)\b|\bwhat\s+(software|tool|app|platform|system|crm|service)s?\s+(do|does|are|would)\s+(you|people|y'?all)\b|\b(recommend|suggest)\s+(a|an|any)\s+(good\s+)?(software|tool|app|platform|crm|system|service|website|developer|agency)\b", re.I)
+BIZTECH = re.compile(r"software|\btool|\bapp\b|\bapps\b|platform|\bcrm\b|booking|scheduling|schedul|invoic|quot(e|ing)|estimat|\bleads?\b|marketing|\bseo\b|social media|\bads?\b|google business|email|newsletter|\bpos\b|inventory|payroll|reviews?|website|automat|\bbot\b|\bai\b|chatbot|spreadsheet|reminder|customer|follow.?up", re.I)
+FREE_SKIP = re.compile(r"expired|\bdead\b|no longer|ended|sold out|out of stock|\bus only\b|\busa only\b|us residents only|canada only|\bpaid\b|\$\d", re.I)
+FREE_PHYS = re.compile(r"sample|sticker|ship|mail|deliver|postage|kit|box|pack|patch|pin\b|poster|swag|magnet|keychain|t-?shirt|shirt|hat\b|socks|cards?|book|catalog|seed|coupon|trial size|physical|tote|bag|cup|mug", re.I)
 
 
 def log(*a):
@@ -102,7 +109,7 @@ def fetch_apify(minutes):
     inp = {
         "urls": ["https://www.reddit.com/r/%s/" % s for s in SUBS],
         "sort": "new", "postedAfter": "%d minutes" % minutes,
-        "maxPostsPerSource": 25, "includeComments": False, "includeNsfw": False,
+        "maxPostsPerSource": int(CONF.get("apify_max_per_sub", 40)), "includeComments": False, "includeNsfw": False,
     }
     url = ("https://api.apify.com/v2/acts/automation-lab~reddit-scraper/run-sync-get-dataset-items?token=%s&timeout=120"
            % urllib.parse.quote(APIFY))
@@ -115,6 +122,21 @@ def fetch_apify(minutes):
                     "sub": it.get("subreddit", ""), "text": it.get("selfText") or "", "created": it.get("createdAt", ""),
                     "flair": it.get("linkFlairText") or ""})
     return out
+
+
+def kind_of(p):
+    """'freebie', 'rec' (asks for recommendations), 'job' or None (skip)."""
+    t = p["title"]
+    blob = t + " " + p.get("flair", "") + " " + p["text"][:1500]
+    if p["sub"].lower() in FREEBIE_SUBS:
+        if FREE_SKIP.search(t + " " + p.get("flair", "")):
+            return None
+        return "freebie" if FREE_PHYS.search(blob) else None
+    if OFFER.search(t) or re.search(r"for\s*hire", p.get("flair", ""), re.I):
+        return None
+    if REC.search(blob) and (TECH.search(blob) or BIZTECH.search(blob)):
+        return "rec"
+    return "job" if prefilter(p) else None
 
 
 def prefilter(p):
@@ -135,11 +157,48 @@ def claude(prompt, max_tokens=600):
     return "".join(b.get("text", "") for b in json.loads(out).get("content", []))
 
 
-def judge_and_draft(p):
+def judge_freebie(p):
+    """Returns (fit, reason). Fit = a free physical item mailed at no cost, plausibly available in Spain/EU or worldwide."""
+    if not AKEY:
+        return True, ""
+    prompt = f"""A person living in Spain (EU) collects free physical items mailed for free (samples, stickers, swag) to keep or resell.
+Post in r/{p['sub']}:
+TITLE: {p['title']}
+FLAIR: {p.get('flair', '')}
+TEXT: {p['text'][:1500]}
+
+Is this a FREE PHYSICAL item that gets mailed at no cost, that someone in Spain/EU can plausibly claim (worldwide, EU, Spain,
+or region not limited to US/Canada), with no purchase, no credit card, no app-install spam, no survey farm, not expired?
+Answer ONLY with JSON: {{"fit": true|false, "reason": "<max 12 words, Italian: what it is and where it ships>"}}"""
+    try:
+        d = json.loads(re.search(r"\{.*\}", claude(prompt, 200), re.S).group(0))
+        return bool(d.get("fit")), d.get("reason", "")
+    except Exception as e:
+        log("claude error", e)
+        return False, ""
+
+
+def judge_and_draft(p, kind="job"):
     """Returns (fit: bool, reason, budget, draft)."""
     if not AKEY:
         return True, "", "", ""
-    prompt = f"""You screen Reddit posts for a solo freelancer. He works remotely and builds, with Python and AI tools:
+    if kind == "rec":
+        prompt = f"""You screen Reddit posts for a solo freelancer who builds, with Python and AI tools: bots, automations and
+integrations (APIs, Google Sheets, CRM/booking/invoicing glue, Zapier/n8n style), web scrapers, simple websites and landing
+pages, AI chatbots, review/lead/follow-up automations. This post ASKS FOR RECOMMENDATIONS.
+
+Post in r/{p['sub']}:
+TITLE: {p['title']}
+TEXT: {p['text'][:2500]}
+
+fit = true only if what they want could realistically be solved by a custom bot, automation, AI assistant, scraper or simple
+website he could build (not: physical products, lawyers, accountants, hardware, staff, insurance, unrelated advice).
+Answer ONLY with JSON: {{"fit": true|false, "reason": "<max 12 words, Italian>", "budget": "",
+"draft": "<if fit: a reply in English, 60-110 words: first genuinely help (name 1-2 well-known existing options if relevant,
+honestly), then say that if those don't fit he can build a simple custom version for their exact workflow, how (tools, steps),
+realistic time, ask 1 smart question. No fake portfolio, no invented clients, no prices. Plain text, no signature. If not fit: empty>"}}"""
+    else:
+        prompt = f"""You screen Reddit posts for a solo freelancer. He works remotely and builds, with Python and AI tools:
 Telegram/Discord/X/Threads bots, automations and integrations (APIs, Google Sheets, Zapier/n8n style), web scrapers,
 simple websites and landing pages, AI chatbots, content automation (images/video pipelines). He cannot take
 full-time/W-2/on-site jobs, jobs needing US work authorisation, senior enterprise roles, or anything illegal, spammy
@@ -194,6 +253,17 @@ def notify(p, reason, budget, draft):
     tg("sendMessage", chat_id=TG_CHAT, text=msg, parse_mode="HTML", disable_web_page_preview="true")
 
 
+def notify_freebie(p, reason):
+    preview = p["text"][:300] + ("…" if len(p["text"]) > 300 else "")
+    lines = [f"🎁 <b>r/{esc(p['sub'])}</b>  roba gratis", f"<b>{esc(p['title'])}</b>"]
+    if preview:
+        lines.append(esc(preview))
+    if reason:
+        lines.append(f"🧭 <i>{esc(reason)}</i>")
+    lines.append(f"🔗 {esc(p['url'])}")
+    tg("sendMessage", chat_id=TG_CHAT, text="\n".join(lines)[:4000], parse_mode="HTML", disable_web_page_preview="true")
+
+
 def process(posts, seen, first_run):
     new = 0
     for p in posts:
@@ -202,12 +272,27 @@ def process(posts, seen, first_run):
         seen[p["id"]] = int(time.time())
         if first_run:  # don't flood with old posts at the very first start
             continue
-        if not prefilter(p):
+        kind = kind_of(p)
+        if not kind:
             continue
-        fit, reason, budget, draft = judge_and_draft(p)
+        if kind == "freebie":
+            fit, reason = judge_freebie(p)
+            if not fit:
+                log("skip freebie:", p["title"][:80], "|", reason)
+                continue
+            try:
+                notify_freebie(p, reason)
+                new += 1
+                log("SENT freebie:", p["title"][:90])
+            except Exception as e:
+                log("telegram error", e)
+            continue
+        fit, reason, budget, draft = judge_and_draft(p, kind)
         if not fit:
-            log("skip (AI):", p["sub"], p["title"][:80], "|", reason)
+            log("skip (AI):", kind, p["sub"], p["title"][:80], "|", reason)
             continue
+        if kind == "rec":
+            reason = "💡 chiede consigli: " + reason
         try:
             notify(p, reason, budget, draft)
             new += 1
@@ -221,17 +306,19 @@ def main():
     if not TG_TOKEN or not TG_CHAT:
         sys.exit("TG_TOKEN / TG_CHAT mancanti")
     seen = load_seen()
-    first_run = not seen
+    first_run = True  # at every start: only mark what is already there, notify from the next round
     blocked_since = 0
     last_apify = 0
     try:
-        tg("sendMessage", chat_id=TG_CHAT, text="✅ Subastis Reddit alerts attivo: %d subreddit, controllo ogni %d s." % (len(SUBS), POLL))
+        tg("sendMessage", chat_id=TG_CHAT, text="✅ Subastis Reddit alerts attivo: %d subreddit, controllo ogni %d s (Apify ogni %d min dalle %d)." % (len(SUBS), POLL, APIFY_EVERY // 60, ACTIVE_FROM))
     except Exception:
         log("Messaggio di avvio non inviato: apri il bot su Telegram e premi Avvia (/start), poi riavvia il servizio.")
     while True:
         posts, source = None, "rss"
         try:
-            posts = fetch_rss()
+            posts = fetch_rss() or None  # an empty feed means Reddit is blocking us
+            if posts is None:
+                raise ValueError("feed vuoto")
             if blocked_since:
                 log("RSS di nuovo ok")
                 blocked_since = 0
@@ -241,10 +328,11 @@ def main():
         except Exception as e:
             log("RSS errore:", e)
             blocked_since = blocked_since or time.time()
-        if posts is None and APIFY and time.time() - last_apify >= APIFY_EVERY:
+        hour = __import__("datetime").datetime.now(__import__("zoneinfo").ZoneInfo("Europe/Madrid")).hour
+        if posts is None and APIFY and hour >= ACTIVE_FROM and time.time() - last_apify >= APIFY_EVERY:
             try:
                 mins = max(15, int((time.time() - last_apify) / 60) + 5) if last_apify else 30
-                posts, source = fetch_apify(min(mins, 180)), "apify"
+                posts, source = fetch_apify(min(mins, 240)), "apify"
                 last_apify = time.time()
             except Exception as e:
                 log("Apify errore:", e)
