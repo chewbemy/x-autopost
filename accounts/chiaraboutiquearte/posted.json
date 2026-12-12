@@ -1,5 +1,5 @@
 {
-  "counter": 106,
+  "counter": 107,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1152,6 +1152,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131841800553766927",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T22:01:01+00:00",
+      "text": "XI · Justice\n\n💫 When Justice appears, it rarely whispers. It speaks of truth and cause and effect. 💜",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:justice",
+      "product": null,
+      "community": null,
+      "thread_id": "2131871974884348325",
       "reply_id": null
     }
   ],
