@@ -1,5 +1,5 @@
 {
-  "counter": 54,
+  "counter": 55,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -539,6 +539,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131834183592841676",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T21:01:07+00:00",
+      "text": "First paying customer, 9am. He asked if we could take annual billing.\n\nI said yes before checking if Stripe supports it.\n\nNow it's noon and I've read a lot of docs.\n\nLesson: cash in the bank beats a bigger deck. Ship the thing they'll pay for. 💡",
+      "pillar": "money",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2131856899163275616",
       "reply_id": null
     }
   ],

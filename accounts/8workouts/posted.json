@@ -1,5 +1,5 @@
 {
-  "counter": 54,
+  "counter": 55,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -540,6 +540,16 @@
       "community": null,
       "thread_id": "2131834176554881441",
       "reply_id": "2131834177930629260"
+    },
+    {
+      "date": "2026-12-12T21:01:02+00:00",
+      "text": "Self-defense truth: the best fight is the one you walk away from.\n\nThe hero who starts a bar brawl for a laugh gets the poster.\n\nThe one who clocks the exits and leaves early gets to see Monday. 😤",
+      "pillar": "self_defense",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2131856879219278254",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"
