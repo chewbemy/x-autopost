@@ -1,5 +1,5 @@
 {
-  "counter": 102,
+  "counter": 103,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1108,6 +1108,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131721021581558246",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T14:01:24+00:00",
+      "text": "Waning Gibbous\n\nLet the Waning Gibbous remind you that every phase has a purpose.\n\nA little magic for your feed.\n\n💫💜🔮",
+      "pillar": "visual:moon",
+      "format": "video",
+      "subject": "moon:waning_gibbous",
+      "product": null,
+      "community": null,
+      "thread_id": "2131751271556141199",
       "reply_id": null
     }
   ],
