@@ -238,6 +238,23 @@ def esc(s):
     return html.escape(s or "", quote=False)
 
 
+def links(p):
+    """Full post links: old.reddit opens the post directly in any browser (no 'open the app' wall)."""
+    pid = (p.get("id") or "").replace("t3_", "")
+    sub = p.get("sub") or "all"
+    if pid:
+        return f"https://old.reddit.com/r/{sub}/comments/{pid}/", f"https://www.reddit.com/r/{sub}/comments/{pid}/"
+    u = p.get("url") or ""
+    if u.startswith("/"):
+        u = "https://www.reddit.com" + u
+    return u.replace("://www.reddit.com", "://old.reddit.com"), u
+
+
+def link_lines(p):
+    old, www = links(p)
+    return [f'🔗 <a href="{esc(old)}">Apri il post</a>  ·  <a href="{esc(www)}">versione nuova</a>']
+
+
 def notify(p, reason, budget, draft):
     preview = p["text"][:350] + ("…" if len(p["text"]) > 350 else "")
     lines = [f"🔔 <b>r/{esc(p['sub'])}</b>" + (f"  💰 {esc(budget)}" if budget else ""),
@@ -246,7 +263,7 @@ def notify(p, reason, budget, draft):
         lines.append(esc(preview))
     if reason:
         lines.append(f"🧭 <i>{esc(reason)}</i>")
-    lines.append(f"🔗 {esc(p['url'])}")
+    lines += link_lines(p)
     if draft:
         lines.append("\n✍️ Bozza (tocca per copiare):\n<code>" + esc(draft) + "</code>")
     msg = "\n".join(lines)[:4000]
@@ -260,7 +277,7 @@ def notify_freebie(p, reason):
         lines.append(esc(preview))
     if reason:
         lines.append(f"🧭 <i>{esc(reason)}</i>")
-    lines.append(f"🔗 {esc(p['url'])}")
+    lines += link_lines(p)
     tg("sendMessage", chat_id=TG_CHAT, text="\n".join(lines)[:4000], parse_mode="HTML", disable_web_page_preview="true")
 
 
