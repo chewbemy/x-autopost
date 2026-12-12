@@ -1,5 +1,5 @@
 {
-  "counter": 101,
+  "counter": 102,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1097,6 +1097,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131509626575389043",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T12:01:11+00:00",
+      "text": "Virgo · Aug 23 – Sep 22\n\nThe Virgo way of loving: devoted, thoughtful, all in.\n\nHold onto this energy today. ⭐ 🌟",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:virgo",
+      "product": null,
+      "community": null,
+      "thread_id": "2131721021581558246",
       "reply_id": null
     }
   ],
