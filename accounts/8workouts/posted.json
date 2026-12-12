@@ -1,5 +1,5 @@
 {
-  "counter": 51,
+  "counter": 52,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -509,6 +509,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131766308538888649",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T16:30:57+00:00",
+      "text": "Self-defense movie debate: the hero who spots trouble at the bar, nods, and leaves before the chairs start flying gets zero slow-motion shots.\n\nBut in real life, he's the one heading home with a clean shirt.\n\nWhich film has the hero who walked away best? 🎬",
+      "pillar": "self_defense",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2131788908648386588",
       "reply_id": null
     }
   ],
