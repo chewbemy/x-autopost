@@ -1,5 +1,5 @@
 {
-  "counter": 53,
+  "counter": 54,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -529,6 +529,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131811744087683238",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T19:30:51+00:00",
+      "text": "Employee: 3k, 3k, 3k, paid on the 1st, sleeps 7 hours.\n\nFounder: 0, 0, 0, 0, \"we're pre-revenue but the vision is huge\"\n\nTwist: the vision is a number too. So is my bank balance, and only one of them pays rent. 🦄",
+      "pillar": "money",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2131834183592841676",
       "reply_id": null
     }
   ],

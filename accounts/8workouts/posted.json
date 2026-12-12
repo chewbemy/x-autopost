@@ -1,5 +1,5 @@
 {
-  "counter": 53,
+  "counter": 54,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -530,6 +530,16 @@
       "community": null,
       "thread_id": "2131811594711830743",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-12T19:30:50+00:00",
+      "text": "Gym truths, quick list:\n\n1. Stairs after leg day hit different\n2. The rack is for squats, not curls\n3. Rest days count, sit down\n4. Your mirror is always two weeks behind\n5. Keep turning up 💪",
+      "pillar": "gym_truths",
+      "format": "list",
+      "product": "free",
+      "community": null,
+      "thread_id": "2131834176554881441",
+      "reply_id": "2131834177930629260"
     }
   ],
   "started": "2026-12-04"
