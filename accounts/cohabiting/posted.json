@@ -1,5 +1,5 @@
 {
-  "counter": 52,
+  "counter": 53,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -519,6 +519,16 @@
       "product": null,
       "community": null,
       "thread_id": "2131788913807356096",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T18:01:41+00:00",
+      "text": "First customer. Wanted a dark mode.\n\nI said 'sure, give me a weekend.'\n\nFour days later I'm inside a CSS file, questioning my career choices. 🦄\n\nLesson: the first request is a gift. Say yes, then learn it the hard way.",
+      "pillar": "reality",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2131811744087683238",
       "reply_id": null
     }
   ],

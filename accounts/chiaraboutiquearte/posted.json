@@ -1,5 +1,5 @@
 {
-  "counter": 104,
+  "counter": 105,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1130,6 +1130,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131781399887712521",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T18:01:39+00:00",
+      "text": "Waxing Crescent\n\n🔮 Three words for the Waxing Crescent: hope, first steps, momentum.\n\nYour daily dose of stardust.",
+      "pillar": "visual:moon",
+      "format": "video",
+      "subject": "moon:waxing_crescent",
+      "product": null,
+      "community": null,
+      "thread_id": "2131811733518065978",
       "reply_id": null
     }
   ],
