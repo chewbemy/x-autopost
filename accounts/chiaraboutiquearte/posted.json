@@ -1,5 +1,5 @@
 {
-  "counter": 103,
+  "counter": 104,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1119,6 +1119,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131751271556141199",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T16:01:07+00:00",
+      "text": "XIV · Temperance\n\nIf this card found you today, read it as a sign of balance.\n\nRead it, then close your eyes for three breaths. 🌟 💫",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:temperance",
+      "product": null,
+      "community": null,
+      "thread_id": "2131781399887712521",
       "reply_id": null
     }
   ],
