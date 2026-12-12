@@ -1,5 +1,5 @@
 {
-  "counter": 105,
+  "counter": 106,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1141,6 +1141,17 @@
       "product": null,
       "community": null,
       "thread_id": "2131811733518065978",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-12T20:01:07+00:00",
+      "text": "Leo · Jul 23 – Aug 22\n\nThe Leo way of loving: brave of heart, radiant, all in. 💫 ✨",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:leo",
+      "product": null,
+      "community": null,
+      "thread_id": "2131841800553766927",
       "reply_id": null
     }
   ],
