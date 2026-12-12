@@ -252,7 +252,7 @@ def links(p):
 
 def link_lines(p):
     old, www = links(p)
-    return [f'🔗 <a href="{esc(old)}">Apri il post</a>  ·  <a href="{esc(www)}">versione nuova</a>']
+    return [f'📱 <a href="{esc(www)}">Apri nell\'app Reddit</a>  ·  🌐 <a href="{esc(old)}">nel browser</a>']
 
 
 def notify(p, reason, budget, draft):
