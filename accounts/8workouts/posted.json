@@ -1,5 +1,5 @@
 {
-  "counter": 59,
+  "counter": 60,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -590,6 +590,16 @@
       "community": null,
       "thread_id": "2132128673218068902",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-13T16:31:00+00:00",
+      "text": "Sleep is where muscle actually gets built. The gym just gets the credit.\n\nAdd a rep, add 2.5kg, repeat next week.\n\nBoring works. Ego doesn't. 💪",
+      "pillar": "training",
+      "format": "truth",
+      "product": "free",
+      "community": null,
+      "thread_id": "2132151309021393210",
+      "reply_id": "2132151310074188115"
     }
   ],
   "started": "2026-12-04"
