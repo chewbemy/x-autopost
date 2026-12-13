@@ -1,5 +1,5 @@
 {
-  "counter": 108,
+  "counter": 109,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1174,6 +1174,17 @@
       "product": null,
       "community": null,
       "thread_id": "2132083495014936846",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T14:01:05+00:00",
+      "text": "VII · The Chariot\n\nSit with The Chariot for a minute. What does drive mean for you right now?\n\nScreenshot it, set it as your wallpaper.\n\n🌟🔮",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_chariot",
+      "product": null,
+      "community": null,
+      "thread_id": "2132113579599941786",
       "reply_id": null
     }
   ],
