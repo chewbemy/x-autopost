@@ -1,5 +1,5 @@
 {
-  "counter": 60,
+  "counter": 61,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -599,6 +599,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132151315883331748",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T18:01:38+00:00",
+      "text": "First hard no, a month in.\n\nBootstrapper: profit 200, profit 200, rent paid.\nFounder with a deck: 0, 0, \"pre-revenue but huge.\"\n\nThe deck is a number. So is my bank balance. Only one pays rent. 🦄",
+      "pillar": "money",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2132174117914698158",
       "reply_id": null
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "counter": 110,
+  "counter": 111,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1196,6 +1196,17 @@
       "product": null,
       "community": null,
       "thread_id": "2132143834624909524",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T18:01:36+00:00",
+      "text": "The Sun\n\n💫 Affirmation for The Sun energy: “I honour my identity.”\n\nPause here for a moment.",
+      "pillar": "visual:planet",
+      "format": "video",
+      "subject": "planet:sun",
+      "product": null,
+      "community": null,
+      "thread_id": "2132174111740756276",
       "reply_id": null
     }
   ],

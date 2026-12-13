@@ -1,5 +1,5 @@
 {
-  "counter": 60,
+  "counter": 61,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -600,6 +600,16 @@
       "community": null,
       "thread_id": "2132151309021393210",
       "reply_id": "2132151310074188115"
+    },
+    {
+      "date": "2026-12-13T18:01:07+00:00",
+      "text": "Self-defense, no drama:\n\n1. Notice trouble early\n2. Step away calmly\n3. Keep your voice steady\n4. Leave before it escalates\n5. Walking home counts as winning 😤",
+      "pillar": "self_defense",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2132173986448470451",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"
