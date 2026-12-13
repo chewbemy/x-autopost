@@ -1,5 +1,5 @@
 {
-  "counter": 63,
+  "counter": 64,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -629,6 +629,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132219278321475956",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T22:30:57+00:00",
+      "text": "Builder question: which boring AI task did you hand off this month that you'd never have bothered to script by hand?\n\nMine: sorting 400 scanned receipts into folders. Took an afternoon to set up, saved me a whole Sunday.\n\nWhat's yours?",
+      "pillar": "ai_builders",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "2132241894772207957",
       "reply_id": null
     }
   ],
