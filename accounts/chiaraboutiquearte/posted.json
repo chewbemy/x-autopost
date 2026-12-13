@@ -1,5 +1,5 @@
 {
-  "counter": 109,
+  "counter": 110,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1185,6 +1185,17 @@
       "product": null,
       "community": null,
       "thread_id": "2132113579599941786",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T16:01:18+00:00",
+      "text": "Earth\n\n✨ How does Earth live in you? Grounding, body, abundance.\n\nSave this for the day you need it. ⭐",
+      "pillar": "visual:element",
+      "format": "video",
+      "subject": "element:earth",
+      "product": null,
+      "community": null,
+      "thread_id": "2132143834624909524",
       "reply_id": null
     }
   ],
