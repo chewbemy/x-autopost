@@ -1,5 +1,5 @@
 {
-  "counter": 61,
+  "counter": 62,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -609,6 +609,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132174117914698158",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T19:30:52+00:00",
+      "text": "Founder with a deck: 0, 0, 0, \"pre-revenue but the TAM is huge\"\n\nFounder without a deck: 0, 0, 1 customer, \"he asked for dark mode\"\n\nTwist: one of us is building a spreadsheet of imaginary users. The other is building the thing the one real user asked for. 🦄",
+      "pillar": "reality",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2132196575698952328",
       "reply_id": null
     }
   ],

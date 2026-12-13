@@ -1,5 +1,5 @@
 {
-  "counter": 61,
+  "counter": 62,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -609,6 +609,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132173986448470451",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T19:30:50+00:00",
+      "text": "Versus, gym edition.\n\nThe guy who rests between sets for 30 seconds\nvs\nthe guy who scrolls his phone for 10 minutes\n\nOne is training. One is waiting for a text back. Who would you rather spot you? 💪",
+      "pillar": "gym_truths",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2132196568283468157",
       "reply_id": null
     }
   ],
