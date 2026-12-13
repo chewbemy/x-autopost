@@ -1,5 +1,5 @@
 {
-  "counter": 112,
+  "counter": 113,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1218,6 +1218,17 @@
       "product": null,
       "community": null,
       "thread_id": "2132204293201781047",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T22:01:09+00:00",
+      "text": "III · The Empress\n\nThe Empress reminds you that nurture is allowed.\n\nBreathe in, read it twice.\n\n🔮",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_empress",
+      "product": null,
+      "community": null,
+      "thread_id": "2132234392537796889",
       "reply_id": null
     }
   ],
