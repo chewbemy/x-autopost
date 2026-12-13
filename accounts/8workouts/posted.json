@@ -1,5 +1,5 @@
 {
-  "counter": 62,
+  "counter": 63,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -619,6 +619,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132196568283468157",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-13T21:01:02+00:00",
+      "text": "Best one-take fight scene in martial-arts film history? No cuts, no stunt double hiding in the edit, just a hero who is clearly running out of air.\n\nWhich unbroken brawl would you put on the screen at a family dinner? 🎬",
+      "pillar": "movie_questions",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2132219265180663921",
       "reply_id": null
     }
   ],
