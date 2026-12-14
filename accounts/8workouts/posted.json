@@ -1,5 +1,5 @@
 {
-  "counter": 67,
+  "counter": 68,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -669,6 +669,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132491094059327560",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T16:30:54+00:00",
+      "text": "Versus, movie edition.\n\nThe hero who fights to win the crowd\nvs\nthe hero who reads the room, clocks the exits, and walks out\n\nOne gets the slow-motion shot. One gets to sleep in his own bed. Which one wins a real night out? 🎬",
+      "pillar": "self_defense",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2132513673708998989",
       "reply_id": null
     }
   ],
