@@ -1,5 +1,5 @@
 {
-  "counter": 66,
+  "counter": 67,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -659,6 +659,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132468407526387946",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T15:01:13+00:00",
+      "text": "Pitched a tool that splits a shared fridge's leftovers into labelled containers.\n\nFirst beta user: 'I don't own containers.'\n\nNo feature for that. Sent him a tiny checklist instead.\n\nHard no taught me: a product you can't use yet is still a product. 🦄",
+      "pillar": "ideas",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2132491101902651867",
       "reply_id": null
     }
   ],

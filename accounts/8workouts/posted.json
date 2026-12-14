@@ -1,5 +1,5 @@
 {
-  "counter": 66,
+  "counter": 67,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -660,6 +660,16 @@
       "community": null,
       "thread_id": "2132468394649845803",
       "reply_id": "2132468395853627668"
+    },
+    {
+      "date": "2026-12-14T15:01:11+00:00",
+      "text": "Training truths, no fluff:\n\n1. Add a rep, then add weight\n2. Sleep is where you grow\n3. Ego gets you hurt, form keeps you in\n4. Show up on the bad days\n5. Boring wins every time 💪",
+      "pillar": "training",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2132491094059327560",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"
