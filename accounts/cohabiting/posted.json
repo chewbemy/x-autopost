@@ -1,5 +1,5 @@
 {
-  "counter": 71,
+  "counter": 72,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -709,6 +709,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132581665016832108",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T22:30:56+00:00",
+      "text": "Founder lessons, the short version:\n\nTalk to users before feature four.\nSay no, then learn why.\nRaise prices sooner than feels polite.\nHire your first person slower than you want.\nFocus is the feature. 🦄",
+      "pillar": "lessons",
+      "format": "ideas_list",
+      "product": null,
+      "community": null,
+      "thread_id": "2132604276346089705",
       "reply_id": null
     }
   ],
