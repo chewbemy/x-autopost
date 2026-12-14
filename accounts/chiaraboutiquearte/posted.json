@@ -1,5 +1,5 @@
 {
-  "counter": 117,
+  "counter": 118,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1273,6 +1273,17 @@
       "product": null,
       "community": null,
       "thread_id": "2132536457369661514",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T20:01:31+00:00",
+      "text": "Cygnus\n\nCygnus: the swan flying along the Milky Way with open wings. ⭐ 🌟",
+      "pillar": "visual:constellation",
+      "format": "video",
+      "subject": "const:cygnus",
+      "product": null,
+      "community": null,
+      "thread_id": "2132566676030079194",
       "reply_id": null
     }
   ],
