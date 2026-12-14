@@ -37,13 +37,13 @@ AKEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 APIFY = os.environ.get("APIFY_TOKEN", "").strip()
 
 OFFER = re.compile(r"\[\s*(for\s*hire|offer|offering)\s*\]|^for hire\b", re.I)
-HIRING = re.compile(r"\[\s*(hiring|task|request|paid|job)\s*\]|\bhiring\b|\blooking for (a|an|someone|somebody|freelancer|developer|dev)\b|\bneed (a|an|someone|somebody|help)\b|\bwill pay\b|\bpaying\b|\bcan (someone|anyone) (build|make|create|help)\b|\bwho can (build|make|create)\b|\b(budget|bounty)\b", re.I)
+HIRING = re.compile(r"\[\s*(hiring|task|request|paid|job)\s*\]|\bhiring\b|\blooking for (a|an|someone|somebody|freelancer|developer|dev)\b|\bneed (a|an|someone|somebody|help)\b|\bwill pay\b|\bpaying\b|\bcan (someone|anyone) (build|make|create|help)\b|\bwho can (build|make|create)\b|\b(budget|bounty)\b|\b(someone|anyone|somebody) to (fix|solve|set ?up|build|automate|handle|sort out)\b|\b(help|need) (me )?(to )?(fix|solve|set ?up|automate)\b|\bcan (someone|anyone) (fix|solve|set ?up|automate)\b|\b(looking for|need) (a )?(tool|software|saas|app|service|solution) (to|that|for)\b", re.I)
 TECH = re.compile(r"\bbots?\b|automat|scrap|crawler|\bscript|python|javascript|node\.?js|telegram|discord|\bai\b|\bgpt\b|\bllm\b|chatbot|claude|openai|website|web ?site|web ?app|landing page|shopify|wordpress|webflow|\bapi\b|excel|google sheets?|spreadsheet|zapier|\bn8n\b|make\.com|integration|data entry|extension|\bapp\b|\bsaas\b|dashboard|video edit|thumbnail|content", re.I)
 JOB_SUBS = {s.lower() for s in CONF.get("job_subreddits", [])}
 # people asking for recommendations: "anyone got recommendations for ..." and close variants
 REC = re.compile(r"\bany(one|body|1)\s+(got|have|has)\s+(any\s+)?(recommendations?|recs?|suggestions?)\b|\bany\s+(recommendations?|recs?|suggestions?)\s+(for|on)\b|\bcan\s+(any(one|body)|someone|somebody)\s+recommend\b|\blooking\s+for\s+(a\s+)?(recommendations?|recs?|suggestions?)\b|\bwhat\s+(software|tool|app|platform|system|crm|service)s?\s+(do|does|are|would)\s+(you|people|y'?all)\b|\b(recommend|suggest)\s+(a|an|any)\s+(good\s+)?(software|tool|app|platform|crm|system|service|website|developer|agency)\b", re.I)
 BIZTECH = re.compile(r"software|\btool|\bapp\b|\bapps\b|platform|\bcrm\b|booking|scheduling|schedul|invoic|quot(e|ing)|estimat|\bleads?\b|marketing|\bseo\b|social media|\bads?\b|google business|email|newsletter|\bpos\b|inventory|payroll|reviews?|website|automat|\bbot\b|\bai\b|chatbot|spreadsheet|reminder|customer|follow.?up", re.I)
-FREE_SKIP = re.compile(r"expired|\bdead\b|no longer|ended|sold out|out of stock|\bus only\b|\busa only\b|us residents only|canada only|\bpaid\b|\$\d", re.I)
+FREE_SKIP = re.compile(r"expired|\bdead\b|no longer|ended|sold out|out of stock|\bus only\b|\busa only\b|us residents only|canada only|\bpaid\b", re.I)
 FREE_PHYS = re.compile(r"sample|sticker|ship|mail|deliver|postage|kit|box|pack|patch|pin\b|poster|swag|magnet|keychain|t-?shirt|shirt|hat\b|socks|cards?|book|catalog|seed|coupon|trial size|physical|tote|bag|cup|mug", re.I)
 
 
@@ -131,7 +131,7 @@ def kind_of(p):
     if p["sub"].lower() in FREEBIE_SUBS:
         if FREE_SKIP.search(t + " " + p.get("flair", "")):
             return None
-        return "freebie" if FREE_PHYS.search(blob) else None
+        return "freebie"
     if OFFER.search(t) or re.search(r"for\s*hire", p.get("flair", ""), re.I):
         return None
     if REC.search(blob) and (TECH.search(blob) or BIZTECH.search(blob)):
@@ -146,7 +146,7 @@ def prefilter(p):
         return False
     if p["sub"].lower() in JOB_SUBS:
         return bool(HIRING.search(t) or re.search(r"hiring|task|request", p.get("flair", ""), re.I)) and bool(TECH.search(blob))
-    return bool(HIRING.search(blob)) and bool(TECH.search(blob))
+    return bool(HIRING.search(blob)) and bool(TECH.search(blob) or BIZTECH.search(blob))
 
 
 def claude(prompt, max_tokens=600):
@@ -161,15 +161,17 @@ def judge_freebie(p):
     """Returns (fit, reason). Fit = a free physical item mailed at no cost, plausibly available in Spain/EU or worldwide."""
     if not AKEY:
         return True, ""
-    prompt = f"""A person living in Spain (EU) collects free physical items mailed for free (samples, stickers, swag) to keep or resell.
+    prompt = f"""A person living in Spain (EU) collects freebies: free physical items mailed for free (samples, stickers, swag)
+and free digital items (games, apps, ebooks, courses, software licences, credits) to use, resell or share with his audience.
 Post in r/{p['sub']}:
 TITLE: {p['title']}
 FLAIR: {p.get('flair', '')}
 TEXT: {p['text'][:1500]}
 
-Is this a FREE PHYSICAL item that gets mailed at no cost, that someone in Spain/EU can plausibly claim (worldwide, EU, Spain,
-or region not limited to US/Canada), with no purchase, no credit card, no app-install spam, no survey farm, not expired?
-Answer ONLY with JSON: {{"fit": true|false, "reason": "<max 12 words, Italian: what it is and where it ships>"}}"""
+fit = true if it is genuinely FREE right now (100% off, no purchase, no credit card, no app-install spam, no survey farm,
+not expired) AND either a physical item someone in Spain/EU can plausibly claim (worldwide, EU, Spain, not US/Canada only)
+or a digital item claimable from anywhere.
+Answer ONLY with JSON: {{"fit": true|false, "reason": "<max 12 words, Italian: what it is, digital or physical, where it ships>"}}"""
     try:
         d = json.loads(re.search(r"\{.*\}", claude(prompt, 200), re.S).group(0))
         return bool(d.get("fit")), d.get("reason", "")
@@ -192,7 +194,7 @@ TITLE: {p['title']}
 TEXT: {p['text'][:2500]}
 
 fit = true only if what they want could realistically be solved by a custom bot, automation, AI assistant, scraper or simple
-website he could build (not: physical products, lawyers, accountants, hardware, staff, insurance, unrelated advice).
+website he could build, or an existing SaaS/tool he could set up for them (not: physical products, lawyers, accountants, hardware, staff, insurance, unrelated advice).
 Answer ONLY with JSON: {{"fit": true|false, "reason": "<max 12 words, Italian>", "budget": "",
 "draft": "<if fit: a reply in English, 60-110 words: first genuinely help (name 1-2 well-known existing options if relevant,
 honestly), then say that if those don't fit he can build a simple custom version for their exact workflow, how (tools, steps),
