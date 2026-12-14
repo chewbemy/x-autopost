@@ -1,5 +1,5 @@
 {
-  "counter": 64,
+  "counter": 65,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -639,6 +639,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132241870432718926",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T12:01:05+00:00",
+      "text": "Progressive overload is boring.\nAdd a rep. Add 2.5kg. Repeat next week.\n\nThe guy who changes his program every Monday is still chasing the same empty bar. Which one are you? 💪",
+      "pillar": "training",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2132445770422886472",
       "reply_id": null
     }
   ],
