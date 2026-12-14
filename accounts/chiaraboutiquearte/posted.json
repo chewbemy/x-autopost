@@ -1,5 +1,5 @@
 {
-  "counter": 115,
+  "counter": 116,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1251,6 +1251,17 @@
       "product": null,
       "community": null,
       "thread_id": "2132476120096506199",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T16:01:26+00:00",
+      "text": "Capricorn · Dec 22 – Jan 19\n\nTo every Capricorn: you are ambitious and built to last. Never let anyone dim that.\n\nPause here for a moment.\n\n✨💜",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:capricorn",
+      "product": null,
+      "community": null,
+      "thread_id": "2132506255860076600",
       "reply_id": null
     }
   ],
