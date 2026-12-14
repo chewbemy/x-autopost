@@ -1,5 +1,5 @@
 {
-  "counter": 68,
+  "counter": 69,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -679,6 +679,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132513679178350596",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T18:01:29+00:00",
+      "text": "Lessons from year one of building:\n1. Rejection is free research\n2. Consistency beats weekend sprints\n3. Boring fixes keep paying customers\n4. Ask before you add feature four\n5. Rest counts as part of the work 🦄",
+      "pillar": "mindset",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2132536467578650786",
       "reply_id": null
     }
   ],
