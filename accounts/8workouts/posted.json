@@ -1,5 +1,5 @@
 {
-  "counter": 70,
+  "counter": 71,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -699,6 +699,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132558970589999217",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T21:01:02+00:00",
+      "text": "Best one-take fight scene in martial-arts film history?\n\nWhich unbroken brawl makes you forget it was choreographed? I'll go first: the hallway fight. Which one would you pick? 🎬",
+      "pillar": "gym_truths",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2132581654501675104",
       "reply_id": null
     }
   ],

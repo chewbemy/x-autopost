@@ -1,5 +1,5 @@
 {
-  "counter": 70,
+  "counter": 71,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -699,6 +699,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132558981180669985",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T21:01:05+00:00",
+      "text": "Pitch deck revenue: 0, 0, 0, 'pre-revenue, huge TAM.'\n\nRent: due on the 1st, in cash.\n\nYour bank balance is the only number that can't be spun. Count what actually came in, then decide what to build. 🦄",
+      "pillar": "money",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2132581665016832108",
       "reply_id": null
     }
   ],
