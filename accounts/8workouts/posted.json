@@ -1,5 +1,5 @@
 {
-  "counter": 65,
+  "counter": 66,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -650,6 +650,16 @@
       "community": null,
       "thread_id": "2132445770422886472",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-14T13:30:59+00:00",
+      "text": "Best one-take fight scene in martial-arts film history?\n\nLong unbroken takes, no cuts hiding the stunt double, and the hero is clearly out of breath by the end.\n\nWhich one do you rewatch even though you know every move?",
+      "pillar": "gym_truths",
+      "format": "hot_question",
+      "product": "free",
+      "community": null,
+      "thread_id": "2132468394649845803",
+      "reply_id": "2132468395853627668"
     }
   ],
   "started": "2026-12-04"
