@@ -1,5 +1,5 @@
 {
-  "counter": 69,
+  "counter": 70,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -689,6 +689,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132536467578650786",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-14T19:30:56+00:00",
+      "text": "Builder question: what's the first thing you built with AI that you'd never have bothered to script by hand?\n\nMine: a tool that turns my messy voice memos into a tidy to-do list. Took one evening. Saved me a lot of squinting at my own handwriting.\n\nWhat's yours?",
+      "pillar": "ai_builders",
+      "format": "question",
+      "product": null,
+      "community": null,
+      "thread_id": "2132558981180669985",
       "reply_id": null
     }
   ],
