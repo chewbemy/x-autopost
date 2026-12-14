@@ -1,5 +1,5 @@
 #!/bin/bash
-# update the Reddit alerts bot on the server: no small-business subs, freelance + SaaS + freebies, poll 90 s, Apify every 30 min
+# update the Reddit alerts bot on the server: no small-business subs, freelance + SaaS + freebies, poll 90 s, Apify hourly
 set -e
 cd /opt/reddit-alerts
 cp bot.py bot.py.bak; cp config.json config.json.bak
