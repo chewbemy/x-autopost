@@ -1,5 +1,5 @@
 {
-  "counter": 77,
+  "counter": 78,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -770,6 +770,16 @@
       "community": null,
       "thread_id": "2132898746702712989",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-15T19:30:49+00:00",
+      "text": "Leg day, the real timeline:\n\nMonday: I'm fine.\nTuesday: stairs are a personal enemy.\nWednesday: I walk like a cowboy.\nThursday: I forget and do it again. 💪",
+      "pillar": "gym_truths",
+      "format": "truth",
+      "product": "free",
+      "community": null,
+      "thread_id": "2132921339400827033",
+      "reply_id": "2132921340801810555"
     }
   ],
   "started": "2026-12-04"
