@@ -1,5 +1,5 @@
 {
-  "counter": 73,
+  "counter": 74,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -729,6 +729,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132808319702295026",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T13:31:01+00:00",
+      "text": "Founder with a deck: 0, 0, 0, \"pre-revenue but the TAM is huge\"\n\nFounder with a spreadsheet: 1 customer, 1 refund, 1 very detailed bug report\n\nTwist: the refund taught me more than the deck did. The deck still has no rent money in it. 🦄",
+      "pillar": "reality",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2132830788773122544",
       "reply_id": null
     }
   ],
