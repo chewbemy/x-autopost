@@ -1,5 +1,5 @@
 {
-  "counter": 74,
+  "counter": 75,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -739,6 +739,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132830788773122544",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T15:01:12+00:00",
+      "text": "Lessons from month six of building:\n1. Ship the boring fix first\n2. Five user calls beat ten features\n3. Hire slower than feels comfortable\n4. Your 2am bug is not urgent\n5. Charge more, then listen 🦄",
+      "pillar": "reality",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2132853486324683195",
       "reply_id": null
     }
   ],
