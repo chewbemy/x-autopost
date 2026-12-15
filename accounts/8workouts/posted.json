@@ -1,5 +1,5 @@
 {
-  "counter": 75,
+  "counter": 76,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -749,6 +749,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132853466460528726",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T16:30:55+00:00",
+      "text": "Movie debate: which martial-arts film has the hero who spots trouble at the bar, nods, and walks out before the chairs fly?\n\nNo slow-motion shot for him. But he's the one who gets home with a clean shirt. Your pick? 🎬",
+      "pillar": "self_defense",
+      "format": "hot_question",
+      "product": null,
+      "community": null,
+      "thread_id": "2132876066138251452",
       "reply_id": null
     }
   ],
