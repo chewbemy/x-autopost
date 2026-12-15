@@ -1,5 +1,5 @@
 {
-  "counter": 124,
+  "counter": 125,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1350,6 +1350,17 @@
       "product": null,
       "community": null,
       "thread_id": "2132928966277181463",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T22:01:05+00:00",
+      "text": "IX · The Hermit\n\nAffirmation from The Hermit: “I welcome solitude into my life.”\n\nKeep this one close. ✨",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_hermit",
+      "product": null,
+      "community": null,
+      "thread_id": "2132959153056305193",
       "reply_id": null
     }
   ],
