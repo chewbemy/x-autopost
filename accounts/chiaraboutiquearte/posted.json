@@ -1,5 +1,5 @@
 {
-  "counter": 120,
+  "counter": 121,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1306,6 +1306,17 @@
       "product": null,
       "community": null,
       "thread_id": "2132808313385730403",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T14:01:17+00:00",
+      "text": "Pisces · Feb 19 – Mar 20\n\nBorn between Feb 19 – Mar 20? Then you know: guided by intuition first, dreamy always.\n\nBreathe in, read it twice.\n\n💜",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:pisces",
+      "product": null,
+      "community": null,
+      "thread_id": "2132838407256871072",
       "reply_id": null
     }
   ],
