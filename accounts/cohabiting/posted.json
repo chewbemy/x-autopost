@@ -1,5 +1,5 @@
 {
-  "counter": 79,
+  "counter": 80,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -789,6 +789,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132944064051916892",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T22:31:04+00:00",
+      "text": "Founder: 0, 0, 0, 0, \"pre-revenue but the vision is massive\"\n\nIndie hacker: 0, 0, 1 customer, \"he asked for a CSV export\"\n\nTwist: one of us is writing a 40-slide deck about users who don't exist. The other is answering emails from the one who does. 🦄",
+      "pillar": "lessons",
+      "format": "versus",
+      "product": null,
+      "community": null,
+      "thread_id": "2132966700630905086",
       "reply_id": null
     }
   ],
