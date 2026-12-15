@@ -1,5 +1,5 @@
 {
-  "counter": 76,
+  "counter": 77,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -759,6 +759,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132876076850524320",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T18:01:13+00:00",
+      "text": "The AI drafted the support reply in 4 seconds.\n\nI spent 40 minutes fixing the tone, the greeting and the bit where it promised a refund I can't give.\n\nAI saves time on the blank page. It doesn't save you from knowing what your customer actually needs.",
+      "pillar": "ai_builders",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2132898789702742485",
       "reply_id": null
     }
   ],
