@@ -1,5 +1,5 @@
 {
-  "counter": 72,
+  "counter": 73,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -720,6 +720,16 @@
       "community": null,
       "thread_id": "2132604264715264098",
       "reply_id": "2132604265977803104"
+    },
+    {
+      "date": "2026-12-15T12:01:10+00:00",
+      "text": "Martial-arts movie debate: the hero who fights every bar brawl gets the slow-motion shot.\n\nThe one who clocks the exits and leaves gets to wake up next morning with a clean shirt.\n\nWhich film has the smartest walk-away? 🎬",
+      "pillar": "movie_questions",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2132808177884479514",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"

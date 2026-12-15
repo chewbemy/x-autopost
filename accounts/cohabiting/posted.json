@@ -1,5 +1,5 @@
 {
-  "counter": 72,
+  "counter": 73,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -719,6 +719,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132604276346089705",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T12:01:43+00:00",
+      "text": "First user asked for a shopping list from a voice note.\n\nI spent the weekend on the speech parser. He said 'cool, but I just need the milk.'\n\nHe was right. I ripped out 80% of it.\n\nLesson: the smallest version that does one job is the real product. 🦄",
+      "pillar": "ideas",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2132808319702295026",
       "reply_id": null
     }
   ],
