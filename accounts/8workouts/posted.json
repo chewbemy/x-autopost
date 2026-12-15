@@ -1,5 +1,5 @@
 {
-  "counter": 78,
+  "counter": 79,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -780,6 +780,16 @@
       "community": null,
       "thread_id": "2132921339400827033",
       "reply_id": "2132921340801810555"
+    },
+    {
+      "date": "2026-12-15T21:01:05+00:00",
+      "text": "Self-defense, no fluff:\n\nThe movie hero throws the first punch to look cool.\n\nThe real one clocks the exits, keeps his voice calm, and walks out before anyone gets a chair thrown.\n\nNo slow-motion shot. Just a clean shirt and a good night's sleep 😤",
+      "pillar": "self_defense",
+      "format": "truth",
+      "product": null,
+      "community": null,
+      "thread_id": "2132944056162336976",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"

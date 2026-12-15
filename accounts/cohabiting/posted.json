@@ -1,5 +1,5 @@
 {
-  "counter": 78,
+  "counter": 79,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -779,6 +779,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132921365665644980",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-15T21:01:07+00:00",
+      "text": "Month one. Bank balance: 340.\n\nI pitched a fancy forecast model to my first customer. He said, \"I just want to know what I owe on the 1st.\"\n\nNo to the model. Yes to the boring invoice reminder.\n\nRent got paid. The forecast can wait. 💡",
+      "pillar": "money",
+      "format": "story",
+      "product": null,
+      "community": null,
+      "thread_id": "2132944064051916892",
       "reply_id": null
     }
   ],
