@@ -1,5 +1,5 @@
 {
-  "counter": 87,
+  "counter": 88,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -875,6 +875,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133306454425645146",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T22:31:11+00:00",
+      "text": "What I think I look like after a heavy squat session:\nbuilt like a statue, ready for the final fight\n\nWhat I actually look like:\nsitting on the gym floor, staring at the ceiling, asking the rack why it did this to me 💪",
+      "pillar": "training",
+      "format": "expectation",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133329117617455494",
       "reply_id": null
     }
   ],

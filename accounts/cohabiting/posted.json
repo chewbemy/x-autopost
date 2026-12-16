@@ -1,5 +1,5 @@
 {
-  "counter": 87,
+  "counter": 88,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -875,6 +875,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133306478081511558",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T22:31:13+00:00",
+      "text": "Builder question: what's the first tiny AI tool you'd ship this weekend if five strangers said they'd pay?\n\nMine: a tool that turns screenshots of a group chat's plans into a calendar invite. Probably too niche, slightly silly.\n\nWhat's yours?",
+      "pillar": "ideas",
+      "format": "question",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133329123359539578",
       "reply_id": null
     }
   ],
