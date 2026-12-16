@@ -1,5 +1,5 @@
 {
-  "counter": 82,
+  "counter": 83,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -820,6 +820,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133193149098938749",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T15:01:08+00:00",
+      "text": "Expectation vs reality, training edition.\n\nWhat I think I look like after a heavy set of squats:\nunstoppable, a legend in the making\n\nWhat I actually look like:\nsitting on the gym floor, staring at the ceiling, asking the rack why it did this to me 💪",
+      "pillar": "training",
+      "format": "expectation",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133215857027215512",
       "reply_id": null
     }
   ],

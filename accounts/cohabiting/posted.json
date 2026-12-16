@@ -1,5 +1,5 @@
 {
-  "counter": 82,
+  "counter": 83,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -820,6 +820,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133193155692384709",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T15:01:09+00:00",
+      "text": "The AI wrote the support reply in four seconds.\n\nI spent forty minutes fixing the tone and the bit where it promised a refund I can't give.\n\nIt saves you the blank page. It can't tell you what the customer actually needs.",
+      "pillar": "ai_builders",
+      "format": "truth",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133215863792656576",
       "reply_id": null
     }
   ],
