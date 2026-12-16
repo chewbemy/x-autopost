@@ -40,6 +40,8 @@ OFFER = re.compile(r"\[\s*(for\s*hire|offer|offering)\s*\]|^for hire\b", re.I)
 HIRING = re.compile(r"\[\s*(hiring|task|request|paid|job)\s*\]|\bhiring\b|\blooking for (a|an|someone|somebody|freelancer|developer|dev)\b|\bneed (a|an|someone|somebody|help)\b|\bwill pay\b|\bpaying\b|\bcan (someone|anyone) (build|make|create|help)\b|\bwho can (build|make|create)\b|\b(budget|bounty)\b|\b(someone|anyone|somebody) to (fix|solve|set ?up|build|automate|handle|sort out)\b|\b(help|need) (me )?(to )?(fix|solve|set ?up|automate)\b|\bcan (someone|anyone) (fix|solve|set ?up|automate)\b|\b(looking for|need) (a )?(tool|software|saas|app|service|solution) (to|that|for)\b", re.I)
 TECH = re.compile(r"\bbots?\b|automat|scrap|crawler|\bscript|python|javascript|node\.?js|telegram|discord|\bai\b|\bgpt\b|\bllm\b|chatbot|claude|openai|website|web ?site|web ?app|landing page|shopify|wordpress|webflow|\bapi\b|excel|google sheets?|spreadsheet|zapier|\bn8n\b|make\.com|integration|data entry|extension|\bapp\b|\bsaas\b|dashboard|video edit|thumbnail|content", re.I)
 JOB_SUBS = {s.lower() for s in CONF.get("job_subreddits", [])}
+# subs where people post "somebody make this" tool ideas: every tech/business post is a candidate
+REQUEST_SUBS = {s.lower() for s in CONF.get("request_subreddits", [])}
 # people asking for recommendations: "anyone got recommendations for ..." and close variants
 REC = re.compile(r"\bany(one|body|1)\s+(got|have|has)\s+(any\s+)?(recommendations?|recs?|suggestions?)\b|\bany\s+(recommendations?|recs?|suggestions?)\s+(for|on)\b|\bcan\s+(any(one|body)|someone|somebody)\s+recommend\b|\blooking\s+for\s+(a\s+)?(recommendations?|recs?|suggestions?)\b|\bwhat\s+(software|tool|app|platform|system|crm|service)s?\s+(do|does|are|would)\s+(you|people|y'?all)\b|\b(recommend|suggest)\s+(a|an|any)\s+(good\s+)?(software|tool|app|platform|crm|system|service|website|developer|agency)\b", re.I)
 BIZTECH = re.compile(r"software|\btool|\bapp\b|\bapps\b|platform|\bcrm\b|booking|scheduling|schedul|invoic|quot(e|ing)|estimat|\bleads?\b|marketing|\bseo\b|social media|\bads?\b|google business|email|newsletter|\bpos\b|inventory|payroll|reviews?|website|automat|\bbot\b|\bai\b|chatbot|spreadsheet|reminder|customer|follow.?up", re.I)
@@ -135,6 +137,8 @@ def kind_of(p):
     if OFFER.search(t) or re.search(r"for\s*hire", p.get("flair", ""), re.I):
         return None
     if REC.search(blob) and (TECH.search(blob) or BIZTECH.search(blob)):
+        return "rec"
+    if p["sub"].lower() in REQUEST_SUBS and (TECH.search(blob) or BIZTECH.search(blob)):
         return "rec"
     return "job" if prefilter(p) else None
 
