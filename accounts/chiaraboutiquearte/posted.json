@@ -1,5 +1,5 @@
 {
-  "counter": 129,
+  "counter": 130,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1405,6 +1405,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133261156982653419",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T20:01:10+00:00",
+      "text": "Gemini · May 21 – Jun 20\n\n🌟 Born between May 21 – Jun 20? Then you know: playful first, endlessly talkative always. 🔮",
+      "pillar": "visual:sign",
+      "format": "video",
+      "subject": "sign:gemini",
+      "product": null,
+      "community": null,
+      "thread_id": "2133291364242583774",
       "reply_id": null
     }
   ],
