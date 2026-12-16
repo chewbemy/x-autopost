@@ -1,5 +1,5 @@
 {
-  "counter": 83,
+  "counter": 84,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -831,6 +831,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133215863792656576",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T16:30:54+00:00",
+      "text": "3 things you could build with AI this weekend:\n1. Receipt sorter for side hustles\n2. Voice memo to to-do list\n3. Quote drafter for handyman jobs\n\nScope it tiny. Ship by Sunday night. 🦄",
+      "pillar": "mindset",
+      "format": "ideas_list",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133238448475508821",
       "reply_id": null
     }
   ],

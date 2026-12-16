@@ -1,5 +1,5 @@
 {
-  "counter": 83,
+  "counter": 84,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -832,6 +832,17 @@
       "community": null,
       "thread_id": "2133215857027215512",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-16T16:30:52+00:00",
+      "text": "Self-defense isn't the big moment.\n\nIt's the 10 seconds before it.\n\nClock the exits. Keep your voice calm. Step back before the situation decides for you.\n\nThe best fight is the one you never had.",
+      "pillar": "self_defense",
+      "format": "truth",
+      "model": "claude-haiku-5-5",
+      "product": "free",
+      "community": null,
+      "thread_id": "2133238441051672859",
+      "reply_id": "2133238442406424788"
     }
   ],
   "started": "2026-12-04"
