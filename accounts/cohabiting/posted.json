@@ -1,5 +1,5 @@
 {
-  "counter": 84,
+  "counter": 85,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -842,6 +842,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133238448475508821",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T18:01:10+00:00",
+      "text": "First hard no, month one.\n\nInvestor: \"Show me the revenue.\"\nMe: \"0, 0, 0, pre-revenue.\"\n\nMy bank balance: 340, and the rent is due on the 1st.\n\nLesson: money that came in beats a bigger deck. Count the cash, then build.",
+      "pillar": "money",
+      "format": "story",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133261162993041513",
       "reply_id": null
     }
   ],

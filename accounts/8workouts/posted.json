@@ -1,5 +1,5 @@
 {
-  "counter": 84,
+  "counter": 85,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -843,6 +843,17 @@
       "community": null,
       "thread_id": "2133238441051672859",
       "reply_id": "2133238442406424788"
+    },
+    {
+      "date": "2026-12-16T18:01:02+00:00",
+      "text": "Versus, real-life edition.\n\nThe hero who fights a crowd for the slow-motion shot\nvs\nthe hero who keeps his guard up and steps back\n\nOne gets the poster. One gets his shirt back clean. Which one would last a real night out? 🥋",
+      "pillar": "movie_realism",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133261130734653608",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"
