@@ -1,5 +1,5 @@
 {
-  "counter": 81,
+  "counter": 82,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -809,6 +809,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133170634696036570",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T13:30:54+00:00",
+      "text": "Best fight scene where the hero is clearly out of breath by the end, no cuts, no stunt double in the edit?\n\nI'll say the warehouse corridor brawl. Which one would you put on the screen at a family dinner? 🎬",
+      "pillar": "movie_questions",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133193149098938749",
       "reply_id": null
     }
   ],
