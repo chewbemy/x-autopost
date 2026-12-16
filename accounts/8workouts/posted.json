@@ -1,5 +1,5 @@
 {
-  "counter": 85,
+  "counter": 86,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -853,6 +853,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133261130734653608",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T19:30:59+00:00",
+      "text": "Gym truths, numbered:\n\n1. Rest days are training\n2. Curling in the rack? Move\n3. Progress photos lie, then tell\n4. Stairs after leg day, respect them\n5. Show up on the boring days 💪",
+      "pillar": "gym_truths",
+      "format": "list",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133283766382501984",
       "reply_id": null
     }
   ],
