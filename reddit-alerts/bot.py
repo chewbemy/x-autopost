@@ -170,7 +170,8 @@ TEXT: {p['text'][:1500]}
 
 fit = true if it is genuinely FREE right now (100% off, no purchase, no credit card, no app-install spam, no survey farm,
 not expired) AND either a physical item someone in Spain/EU can plausibly claim (worldwide, EU, Spain, not US/Canada only)
-or a digital item claimable from anywhere.
+or a digital item claimable from anywhere, or (in referral subreddits) a sign-up/referral bonus that pays free money or
+credits to someone in Spain/EU without having to buy anything (a free account or a small refundable deposit is ok).
 Answer ONLY with JSON: {{"fit": true|false, "reason": "<max 12 words, Italian: what it is, digital or physical, where it ships>"}}"""
     try:
         d = json.loads(re.search(r"\{.*\}", claude(prompt, 200), re.S).group(0))
