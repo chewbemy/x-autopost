@@ -38,6 +38,7 @@ jobs:
       - name: Genera e pubblica
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_TOKEN_CHIARABOUTIQUEARTE: ${{ secrets.X_TOKEN_CHIARABOUTIQUEARTE }}
