@@ -1,5 +1,5 @@
 {
-  "counter": 80,
+  "counter": 81,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -799,6 +799,16 @@
       "product": null,
       "community": null,
       "thread_id": "2132966700630905086",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T12:01:33+00:00",
+      "text": "4 small things you could build with AI this month:\n1. Receipt sorter for side hustles\n2. Voice memo to to-do list\n3. Alt-text writer for shop photos\n4. Refund email drafter for small shops\nScope it tiny. Ship by Sunday. 🦄",
+      "pillar": "ideas",
+      "format": "list",
+      "product": null,
+      "community": null,
+      "thread_id": "2133170663020269589",
       "reply_id": null
     }
   ],
