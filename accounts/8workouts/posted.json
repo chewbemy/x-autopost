@@ -1,5 +1,5 @@
 {
-  "counter": 86,
+  "counter": 87,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -864,6 +864,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133283766382501984",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-16T21:01:08+00:00",
+      "text": "Which martial-arts film has the fight you'd still rewatch knowing every move?\n\nStairwell brawl, hallway scene, or the warehouse corridor? Pick one and defend it. 🎬",
+      "pillar": "movie_questions",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133306454425645146",
       "reply_id": null
     }
   ],
