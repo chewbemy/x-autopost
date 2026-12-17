@@ -1,5 +1,5 @@
 {
-  "counter": 91,
+  "counter": 92,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -919,6 +919,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133585765221429391",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T17:01:27+00:00",
+      "text": "Month one. Pitch deck says 0, 0, 0.\n\nBank says 340. Rent due the 1st.\n\nInvestor: 'Show me revenue.'\nMe: 'Pre-revenue, but huge.'\n\nSo I called my first customer. He paid for a $20 invoice reminder. That's the number that counted. 💡",
+      "pillar": "money",
+      "format": "story",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133608524185735354",
       "reply_id": null
     }
   ],
