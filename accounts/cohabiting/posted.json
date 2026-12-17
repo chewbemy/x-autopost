@@ -1,5 +1,5 @@
 {
-  "counter": 90,
+  "counter": 91,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -908,6 +908,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133563161768833397",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T15:31:01+00:00",
+      "text": "4 things you could build with AI this weekend:\n1. Bank statement categoriser\n2. Recipe scaler for big dinners\n3. Plant care reminder texter\n4. Meeting follow-up email drafter\n\nNone of them need a deck. 🦄",
+      "pillar": "mindset",
+      "format": "ideas_list",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133585765221429391",
       "reply_id": null
     }
   ],
