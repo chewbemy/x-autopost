@@ -1,5 +1,5 @@
 {
-  "counter": 92,
+  "counter": 93,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -930,6 +930,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133600832608174469",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T18:01:03+00:00",
+      "text": "What I think I look like after a month of heavy deadlifts:\nbuilt like a statue, lifting cars for fun\n\nWhat I actually look like:\nsitting on the gym mat, staring at the ceiling, negotiating with my own hamstrings 💪",
+      "pillar": "training",
+      "format": "expectation",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133623522060853397",
       "reply_id": null
     }
   ],
