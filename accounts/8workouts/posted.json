@@ -1,5 +1,5 @@
 {
-  "counter": 89,
+  "counter": 90,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -898,6 +898,17 @@
       "community": null,
       "thread_id": "2133532915023667424",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T13:30:53+00:00",
+      "text": "Versus, gym edition.\n\nThe lifter who records every set and still skips the warm-up\nvs\nthe lifter who warms up for ten minutes and never gets hurt\n\nOne looks serious on the timeline. One is still training in six months. Which one do you trust with a barbell? 💪",
+      "pillar": "gym_truths",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "product": "free",
+      "community": null,
+      "thread_id": "2133555534708056472",
+      "reply_id": "2133555536029245791"
     }
   ],
   "started": "2026-12-04"
