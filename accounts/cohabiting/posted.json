@@ -1,5 +1,5 @@
 {
-  "counter": 93,
+  "counter": 94,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -941,6 +941,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133631032272289899",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T20:01:25+00:00",
+      "text": "Builder question: what's the worst bug you've ever shipped, the one you found at 2am?\n\nMine: a date filter that quietly showed yesterday's users as tomorrow's. Three days to catch it, and one very patient customer who emailed me the screenshot.\n\nWhat's yours?",
+      "pillar": "reality",
+      "format": "question",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133653812850123127",
       "reply_id": null
     }
   ],
