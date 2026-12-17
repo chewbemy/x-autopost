@@ -1,5 +1,5 @@
 {
-  "counter": 88,
+  "counter": 89,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -886,6 +886,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133329123359539578",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T12:01:08+00:00",
+      "text": "The AI wrote the support reply in four seconds.\n\nI spent forty minutes sanding off the fake warmth and the refund I can't give.\n\nIt beats the blank page. It can't tell you what the customer actually needs. Only the phone call can. 🦄",
+      "pillar": "ai_builders",
+      "format": "truth",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133532944794865705",
       "reply_id": null
     }
   ],

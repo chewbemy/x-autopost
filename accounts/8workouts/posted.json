@@ -1,5 +1,5 @@
 {
-  "counter": 88,
+  "counter": 89,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -886,6 +886,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133329117617455494",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T12:01:00+00:00",
+      "text": "Self-defense truth: the cool hero starts the bar fight for the crowd.\n\nThe smart one clocks the exits, keeps his voice calm, and walks out.\n\nNo slow-motion shot. Just a clean shirt and Monday off the chair.",
+      "pillar": "self_defense",
+      "format": "truth",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133532915023667424",
       "reply_id": null
     }
   ],

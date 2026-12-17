@@ -1,5 +1,5 @@
 {
-  "counter": 131,
+  "counter": 132,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1427,6 +1427,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133321576170836117",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T12:01:06+00:00",
+      "text": "I · The Magician\n\nKeywords: willpower, manifestation, skill.\n\nPause here for a moment.\n\n🌟✨",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:the_magician",
+      "product": null,
+      "community": null,
+      "thread_id": "2133532938306298098",
       "reply_id": null
     }
   ],
