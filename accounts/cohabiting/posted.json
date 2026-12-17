@@ -1,5 +1,5 @@
 {
-  "counter": 92,
+  "counter": 93,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -930,6 +930,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133608524185735354",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T18:30:53+00:00",
+      "text": "Lessons from year one of building:\n1. Talk to five users first\n2. Raise prices sooner than polite\n3. Say no, then learn why\n4. Hire slower than feels comfortable\n5. Focus is the feature 🦄",
+      "pillar": "lessons",
+      "format": "list",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133631032272289899",
       "reply_id": null
     }
   ],
