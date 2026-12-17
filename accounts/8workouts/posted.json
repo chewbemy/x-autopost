@@ -1,5 +1,5 @@
 {
-  "counter": 94,
+  "counter": 95,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -952,6 +952,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133646237970932212",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T21:01:04+00:00",
+      "text": "Versus, gym edition.\n\nThe guy who curls in the squat rack\nvs\nthe guy who waits three minutes for the rack and then wipes the bench\n\nOne is a legend in the making. One is a rack hog with a mirror selfie. Who gets your spot on leg day? 💪",
+      "pillar": "gym_truths",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133668824834769404",
       "reply_id": null
     }
   ],
