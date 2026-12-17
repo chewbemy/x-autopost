@@ -1,5 +1,5 @@
 {
-  "counter": 93,
+  "counter": 94,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -941,6 +941,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133623522060853397",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T19:31:19+00:00",
+      "text": "Self-defense, the boring version:\n\nThe movie hero starts the fight for the crowd.\n\nThe real one notices the guy by the door, lowers his voice, and is out the exit before anyone reaches for a bottle. 😤",
+      "pillar": "self_defense",
+      "format": "truth",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133646237970932212",
       "reply_id": null
     }
   ],
