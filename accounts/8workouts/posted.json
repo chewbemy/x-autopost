@@ -1,5 +1,5 @@
 {
-  "counter": 91,
+  "counter": 92,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -919,6 +919,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133578230133358867",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T16:30:53+00:00",
+      "text": "Best martial-arts film fight with the hero clearly gassed by the end and no visible cuts?\n\nI vote the warehouse corridor brawl. Every punch lands heavy and the footwork looks tired in the right way.\n\nWhich one do you rewatch? 🎬",
+      "pillar": "movie_questions",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133600832608174469",
       "reply_id": null
     }
   ],
