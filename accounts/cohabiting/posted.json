@@ -1,5 +1,5 @@
 {
-  "counter": 89,
+  "counter": 90,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -897,6 +897,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133532944794865705",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T14:01:12+00:00",
+      "text": "Idea you could build this month:\n\nFreelance cleaner: 0, 0, 0, \"TAM is huge\"\n\nFreelance cleaner with a spreadsheet: 12 clients, 3 quotes, 1 furious lasagne stain\n\nTwist: the quote drafter is the tool. It doesn't need a deck. 🦄",
+      "pillar": "ideas",
+      "format": "versus",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133563161768833397",
       "reply_id": null
     }
   ],
