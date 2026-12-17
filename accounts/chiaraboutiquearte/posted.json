@@ -1,5 +1,5 @@
 {
-  "counter": 136,
+  "counter": 137,
   "posts": [
     {
       "date": "2026-11-24T17:48:37+00:00",
@@ -1482,6 +1482,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133653806294466865",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-17T22:01:10+00:00",
+      "text": "X · Wheel Of Fortune\n\nToday's card carries three gifts: cycles, change and destiny.\n\nScreenshot it, set it as your wallpaper.\n\n✨🌟",
+      "pillar": "visual:tarot",
+      "format": "video",
+      "subject": "tarot:wheel_of_fortune",
+      "product": null,
+      "community": null,
+      "thread_id": "2133683950078112192",
       "reply_id": null
     }
   ],
