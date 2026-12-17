@@ -1,5 +1,5 @@
 {
-  "counter": 95,
+  "counter": 96,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -964,6 +964,17 @@
       "community": null,
       "thread_id": "2133668824834769404",
       "reply_id": null
+    },
+    {
+      "date": "2026-12-17T22:31:07+00:00",
+      "text": "Martial-arts movie questions:\n\n1. Best stairwell brawl ever?\n2. Most realistic fight, no wire work?\n3. Which hero would you trust in a bar?\n4. Most rewatchable, knowing every move?\n5. Pick one and defend it 🎬",
+      "pillar": "movie_questions",
+      "format": "list",
+      "model": "claude-haiku-5-5",
+      "product": "free",
+      "community": null,
+      "thread_id": "2133691489201074369",
+      "reply_id": "2133691490249724099"
     }
   ],
   "started": "2026-12-04"
