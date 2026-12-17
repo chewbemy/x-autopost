@@ -1,5 +1,5 @@
 {
-  "counter": 90,
+  "counter": 91,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -909,6 +909,17 @@
       "community": null,
       "thread_id": "2133555534708056472",
       "reply_id": "2133555536029245791"
+    },
+    {
+      "date": "2026-12-17T15:01:04+00:00",
+      "text": "Would it work in real life?\n\n1. Wall-run off three walls\n2. Land like a feather\n3. Knee files a formal complaint\n4. Hook-and-sweep still works gassed\n5. Real life: the boring move wins 🎬",
+      "pillar": "movie_realism",
+      "format": "list",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133578230133358867",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"
