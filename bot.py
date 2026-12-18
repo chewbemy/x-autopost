@@ -114,7 +114,15 @@ def plan_post(state, allow_links=True):
         allowed &= set(product["pillars"])
     pillars = [p for p in CONFIG["pillars"] if p["id"] in allowed] or CONFIG["pillars"]
     pillar = pick_rotating(pillars, recent, "pillar")
-    fmt = pick_rotating(CONFIG["formats"], recent, "format")
+    fav = CONFIG.get("favorite_format") or {}
+    fav_fmt = next((f for f in CONFIG["formats"] if f["id"] == fav.get("id")), None)
+    if fav_fmt and fav.get("every") and counter % fav["every"] == 0:
+        fmt = fav_fmt
+        if not community:
+            pillar = next((p for p in CONFIG["pillars"] if p["id"] == "reality"), pillar)
+    else:
+        others = [f for f in CONFIG["formats"] if not fav_fmt or f["id"] != fav_fmt["id"]] or CONFIG["formats"]
+        fmt = pick_rotating(others, recent, "format")
     return counter, pillar, fmt, product, community
 
 
