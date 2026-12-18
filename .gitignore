@@ -1,3 +1,4 @@
 __pycache__/
 .env
 chiara/
+live-ai/*/test.mp4
