@@ -283,7 +283,7 @@ def sink_cmd(out):
         return ["ffmpeg", "-y", "-loglevel", "error", "-f", "mpegts", "-i", "pipe:0", "-c", "copy", out["file"]]
     urls = out["urls"]
     base = ["ffmpeg", "-loglevel", "error", "-f", "mpegts", "-i", "pipe:0", "-map", "0", "-c", "copy",
-            "-bsf:a", "aac_adtstoasc"]
+            "-bsf:a", "aac_adtstoasc", "-tag:v", "7", "-tag:a", "10"]  # flv codec ids (mpegts tags are rejected by flv)
     if len(urls) == 1:
         return base + ["-f", "flv", urls[0]]
     return base + ["-f", "tee", "|".join(f"[f=flv:onfail=ignore]{u}" for u in urls)]
