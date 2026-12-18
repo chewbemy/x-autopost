@@ -1,5 +1,5 @@
 {
-  "counter": 97,
+  "counter": 98,
   "posts": [
     {
       "date": "2026-12-04T17:28:14+00:00",
@@ -985,6 +985,17 @@
       "product": null,
       "community": null,
       "thread_id": "2133895432438731031",
+      "reply_id": null
+    },
+    {
+      "date": "2026-12-18T13:55:34+00:00",
+      "text": "Founder: 0 users. Pre-revenue. The TAM is massive.\n\nIndie hacker: 1 customer. He asked for a CSV export.\n\nTwist: one is writing a 40-slide deck about users who don't exist. The other is answering emails from the one who does. 🦄",
+      "pillar": "reality",
+      "format": "founder_vs_builder",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133924133398626811",
       "reply_id": null
     }
   ],
