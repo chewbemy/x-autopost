@@ -1,4 +1,3 @@
-cd /opt/live-ai
-export KOKORO_DIR=/opt/live-ai/kokoro
-timeout 200 python3 -W ignore -X faulthandler engine.py /opt/live-ai/coach --test 8 2>&1 | grep -v -i deprecat | tail -25
-ls -la coach/test.mp4
+echo "== live@ unit"; sed -n '1,40p' /etc/systemd/system/live@.service
+echo "== env shapes"; for f in /opt/live/8workouts.env /opt/live/8workouts-rumble.env; do echo $f; sed -E 's#(rtmps?://[^/]+/[^/]+/).*#\1***#; s#(DIR=).*#\1&#' $f; done
+ls /opt/live | head -30
