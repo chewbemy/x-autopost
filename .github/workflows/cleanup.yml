@@ -37,6 +37,8 @@ jobs:
           X_TOKEN_SECRET_COHABITING: ${{ secrets.X_TOKEN_SECRET_COHABITING }}
           X_TOKEN_CHIARABOUTIQUEARTE: ${{ secrets.X_TOKEN_CHIARABOUTIQUEARTE }}
           X_TOKEN_SECRET_CHIARABOUTIQUEARTE: ${{ secrets.X_TOKEN_SECRET_CHIARABOUTIQUEARTE }}
+          X_TOKEN_8WORKOUTS: ${{ secrets.X_TOKEN_8WORKOUTS }}
+          X_TOKEN_SECRET_8WORKOUTS: ${{ secrets.X_TOKEN_SECRET_8WORKOUTS }}
           ACCOUNT: ${{ inputs.account }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
         run: python cleanup.py
