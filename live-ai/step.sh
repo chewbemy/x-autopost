@@ -1,3 +1,4 @@
-echo "== live@ unit"; sed -n '1,40p' /etc/systemd/system/live@.service
-echo "== env shapes"; for f in /opt/live/8workouts.env /opt/live/8workouts-rumble.env; do echo $f; sed -E 's#(rtmps?://[^/]+/[^/]+/).*#\1***#; s#(DIR=).*#\1&#' $f; done
-ls /opt/live | head -30
+echo "== crontab"; crontab -l 2>/dev/null | grep -v '^#' | cut -c1-150
+echo "== timers"; systemctl list-timers --all --no-pager | grep -v -E '^$' | cut -c1-150 | tail -12
+echo "== rotate.sh"; head -25 /opt/live/rotate.sh | cut -c1-150
+echo "== watchdog.sh"; head -15 /opt/live/watchdog.sh | cut -c1-150
