@@ -164,7 +164,10 @@ def ask_llm(user, text):
             "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
         with urllib.request.urlopen(req, timeout=30) as r:
             out = json.loads(r.read())
-        return " ".join(b.get("text", "") for b in out.get("content", [])).strip()
+        ans = " ".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text").strip()
+        if not ans:
+            log("llm empty", out.get("stop_reason"), str(out)[:300])
+        return ans
     except Exception as e:
         log("llm error", e)
         return None
@@ -266,7 +269,9 @@ def show_loop():
             # answer only the newest message if many piled up
             while chatq.qsize() > 2:
                 user, text = chatq.get_nowait()
+            log("chat", user, text[:80])
             ans = ask_llm(user, text) or CFG.get("fallback", "")
+            log("reply", ans[:100])
             speak(ans, user, text)
             last_talk = time.time()
         except queue.Empty:
