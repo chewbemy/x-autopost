@@ -1,5 +1,5 @@
 {
-  "counter": 96,
+  "counter": 97,
   "posts": [
     {
       "date": "2026-12-04T17:55:43+00:00",
@@ -975,6 +975,17 @@
       "community": null,
       "thread_id": "2133691489201074369",
       "reply_id": "2133691490249724099"
+    },
+    {
+      "date": "2026-12-18T12:01:03+00:00",
+      "text": "Would it work in real life?\n\nThe hallway brawl in that classic kung fu film: every hit lands, no cuts, and the lead is clearly gassed by the end.\n\nWhich martial-arts film has the fight you'd still rewatch knowing every move? 🎬",
+      "pillar": "movie_realism",
+      "format": "hot_question",
+      "model": "claude-haiku-5-5",
+      "product": null,
+      "community": null,
+      "thread_id": "2133895314159317449",
+      "reply_id": null
     }
   ],
   "started": "2026-12-04"
