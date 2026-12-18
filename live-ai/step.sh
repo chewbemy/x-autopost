@@ -1,6 +1,5 @@
-P=$(systemctl show -p MainPID --value live@rondanini); echo "pid $P since $(ps -o etime= -p $P)"
-ps -o pid,pcpu,etime,args -p $P | cut -c1-120
-ss -tnp | grep "pid=$P," | awk '{print $1,$3,$5}'
-cat /proc/$P/io | grep -E "write_bytes|wchar"; sleep 5; cat /proc/$P/io | grep wchar
-cat /opt/live/rondanini/fixed.conf; sed -E 's#(key|token)[^,]*#\1=<h>#g' /opt/live/rondanini/stillwave.conf | cut -c1-200
-top -bn1 | head -14 | tail -8
+systemctl restart live@rondanini; sleep 20
+P=$(systemctl show -p MainPID --value live@rondanini); echo "pid $P"
+a=$(grep wchar /proc/$P/io | awk '{print $2}'); sleep 10; b=$(grep wchar /proc/$P/io | awk '{print $2}')
+echo "bytes sent in 10s: $((b-a))"
+journalctl -u live@rondanini --no-pager -n 5 -o cat | sed -E 's#rtmps?://[^ ]+#<rtmp>#g' | cut -c1-160
