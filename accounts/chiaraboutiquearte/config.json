@@ -238,7 +238,7 @@
       "active": false
     }
   ],
-  "enabled": true,
+  "enabled": false,
   "communities": [],
   "visual": {
     "enabled": true,
